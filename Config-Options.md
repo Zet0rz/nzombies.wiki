@@ -8,11 +8,15 @@ These options effect a players experience in game.
 
 **Explanation**: This is the number of points each player gets at the very beginning of the game.
 
+***
+
 **Name**: Base starting weapon (IMPORTANT)
 
 **Option**: bnpvbWJpZXM.Config.BaseStartingWeapon
 
 **Explanation**: This is the weapon each player starts with. 
+
+***
 
 **Name**: Base starting ammo
 
