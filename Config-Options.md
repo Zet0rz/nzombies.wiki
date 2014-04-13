@@ -1,3 +1,27 @@
+### Gameplay Settings
+
+These options effect a players experience in game.
+
+**Name**: Base starting points
+
+**Option**: bnpvbWJpZXM.Config.BaseStartingPoints
+
+**Explanation**: This is the number of points each player gets at the very beginning of the game.
+
+**Name**: Base starting weapon (IMPORTANT)
+
+**Option**: bnpvbWJpZXM.Config.BaseStartingWeapon
+
+**Explanation**: This is the weapon each player starts with. 
+
+**Name**: Base starting ammo
+
+**Option**: bnpvbWJpZXM.Config.BaseStartingAmmoAmount
+
+**Explanation**: This is the ammo each player starts with when they begin the game, or get a weapon on the box. 
+
+***
+
 ### Round Curve Settings
 
 These options are for the difficulty of the game. It uses math cures to steadily make the game harder, edit these options if you want to make the game harder or easier. With each attribute, it comes in pairs; The base for the curve, and the difficulty. The calculation for the curve is as follows:
