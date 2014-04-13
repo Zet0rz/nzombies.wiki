@@ -65,4 +65,9 @@ The health of the zombies on round 2 will be: 75 * (2 ^ 0.6) = 113.68 = 114 (Rou
 
 **Explanation**: Increasing this number will make the game harder by making the zombies faster zombies per round, decreasing this number will make the game easier by making adding less speed to the zombies per round.
 
+***
+
+**Name**: Simultaneous Zombies
+**Option**:bnpvbWJpZXM.Config.MaxZombiesSim
+**Explanation**: This is the maximum number of zombies that can spawn at one point in time. Increase this if you think the server / players can handle more than 100 zombies rendered at once
  
