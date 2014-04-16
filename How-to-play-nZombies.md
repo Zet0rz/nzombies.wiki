@@ -49,6 +49,12 @@ If the game starts, then congratulations! If not, troubleshoot below.
 
 ***
 
+## Method 2) Manual Install
+
+### Step 1) 
+
+***
+
 ### Troubleshooting
 
 Problem: It says "You have been set to un-ready since the map does have any zombie spawns placed." 
