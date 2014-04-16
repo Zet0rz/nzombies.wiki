@@ -8,7 +8,7 @@ A quick tutorial in 4 quick and easy steps to help you get started.
 
 ## Step 1) Download
 
-First of all navigate to the main directory page, then on the right hand side click download as zip. Once its finished open your file.
+First of all navigate to the [main directory](https://github.com/Alig96/nzombies) page, then on the right hand side click download as zip. Once its finished open your file.
 
 ![Step 1](http://i.imgur.com/8XuBb5R.jpg)
 
