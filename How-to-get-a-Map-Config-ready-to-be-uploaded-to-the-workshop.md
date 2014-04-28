@@ -47,9 +47,9 @@ This will be used to paste in a few places the addon
 
 ### Step 6) (Advanced) Adding an easter egg to your map
 
-<reserved>
+reserved
 
 ### Step 7) Upload it to the workshop
 
-<reserved>
+reserved
 
