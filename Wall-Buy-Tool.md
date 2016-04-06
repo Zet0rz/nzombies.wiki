@@ -9,7 +9,7 @@ _The tool's interface._
 
 ### Interface and Options
 
-The Weapon Buy Placer has to options. It gets no extra options from Advanced Mode.
+The Weapon Buy Placer has two options. It gets no extra options from Advanced Mode.
 
 - __Weapon Class__
 
