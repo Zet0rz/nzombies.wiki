@@ -9,3 +9,8 @@ _A Barricade as seen in Creative Mode._
 
 - Left Click: Create a Barricade at the location you're aiming at.
 - Right Click: Remove the Barricade you're looking at.
+
+### Gallery
+![](http://i.imgur.com/Bs4oJ2B.png)
+
+_Zombies breaking through a barricade._
