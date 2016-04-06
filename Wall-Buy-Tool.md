@@ -1,4 +1,4 @@
-# Wall Buy Placer
+# Weapon Buy Placer
 This tool allows you to place guns on walls that you can buy for points. You can also resupply ammo for half the price if you already own the gun. If your gun is Pack-a-Punched, ammo resupply will cost 4500. Wall Buys look like white outlines of guns with a blue glow. It does not require Advanced Mode and gets to extra options from it.
 
 
@@ -9,11 +9,11 @@ _The tool's interface._
 
 ### Interface and Options
 
-The Wall Buy Placer has to options. It gets no extra options from Advanced Mode.
+The Weapon Buy Placer has to options. It gets no extra options from Advanced Mode.
 
 - __Weapon Class__
 
-The Weapon it will give when bought. This is a dropdown containing all installed weapons from your game. If you want more options, go to the Garry's Mod Workshop and find some more weapon packs. The outline created by the Wall Buy is also dependant on this weapon's model.
+The Weapon it will give when bought. This is a dropdown containing all installed weapons from your game. If you want more options, go to the Garry's Mod Workshop and find some more weapon packs. The outline created by the Weapon Buy is also dependant on this weapon's model.
 
 - __Price__
 
@@ -21,11 +21,11 @@ The cost of the weapon. Buying the weapon on the wall requires you to pay this a
 
 ### Tool and Controls
 
-- Left Click: Create a Wall Buy with the settings set in the interface.
-- Right Click: Remove the Wall Buy you're looking at.
-- Reload: Update the settings on the Wall Buy you're looking at to what you set in the interface.
+- Left Click: Create a Weapon Buy with the settings set in the interface.
+- Right Click: Remove the Weapon Buy you're looking at.
+- Reload: Update the settings on the Weapon Buy you're looking at to what you set in the interface.
 
 ### Gallery
 ![The Zombie Spawnpoint entity](http://i.imgur.com/diupVV5.png)
 
-_A Wall Buy of an AUG._
+_A Weapon Buy of an AUG._
