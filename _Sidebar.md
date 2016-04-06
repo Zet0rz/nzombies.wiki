@@ -1,4 +1,4 @@
-- Basic Tools
+### Basic Tools
 
 [Zombie Spawn Creator](https://github.com/Zet0rz/nzombies/wiki/Zombie-Spawn-Tool)
 
@@ -24,7 +24,7 @@ Easter Egg Placer
 
 Map Settings
 
-- Advanced Tools
+### Advanced Tools
 
 Nav Locker Tool
 
