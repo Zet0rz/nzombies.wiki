@@ -1,5 +1,5 @@
 # Wall Buy Placer
-This tool allows you to place guns on walls that you can buy for points. You can also resupply ammo for half the price if you already own the gun. If you gun is Pack-a-Punched, ammo resupply will cost 4500. Wall Buys look like white outlines of guns with a blue glow. It does not require Advanced Mode and gets to extra options from it.
+This tool allows you to place guns on walls that you can buy for points. You can also resupply ammo for half the price if you already own the gun. If your gun is Pack-a-Punched, ammo resupply will cost 4500. Wall Buys look like white outlines of guns with a blue glow. It does not require Advanced Mode and gets to extra options from it.
 
 
 
