@@ -9,9 +9,13 @@ _The tool's interface._
 
 The Special Spawn Creator tool has the same two options as the [Zombie Spawn Creator](https://github.com/Zet0rz/nzombies/wiki/Zombie-Spawn-Tool) tool. It gets no extra options from Advanced Mode.
 
-The first one is __Enable Flag?__ It is required for the second option to have any effect. When enabled, the spawnpoint will only spawn zombies and players when doors linked with the same link as set in option 2 has been opened. When disabled, the spawnpoint will always spawn zombies if players are close enough.
+- __Enable Flag?__
 
-The second option is __Flag__. This is the link you use to link it with doors. When set, the spawnpoint will not spawn anything until doors with the same flag has been opened. It is very essential for configs to do this, as this is what prevents zombies and players from spawning in rooms that have not yet been opened. This option will not be set if __Enable Flag?__ has not been set.
+When enabled, the spawnpoint will only spawn zombies and players when doors linked with the same link as set in option 2 has been opened. When disabled, the spawnpoint will always spawn zombies and players if it is close enough. It is required for the second option to have any effect.
+
+- __Flag__
+
+When set, the spawnpoint will not spawn anything until doors with the same flag has been opened. It is very essential for configs to do this, as this is what prevents zombies and players from spawning in rooms that have not yet been opened. This is the link you use to link it with doors. It will not be set if __Enable Flag?__ has not been set.
 
 ### Tool and Controls
 
