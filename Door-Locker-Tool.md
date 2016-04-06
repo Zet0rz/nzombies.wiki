@@ -47,6 +47,12 @@ When set, the Navgroup with this ID will merge with the group with the ID set in
 - Right Click: Remove settings from targeted door.
 - Reload: Display links to spawnpoints with this door's flag. _(This is an outdated feature, may not work properly)_
 
+### Tips and Tricks
+
+- Setting the price to 0 makes the door open whenever the game begins
+- Setting the price to 0 and putting electricity requirement on will make the door open when power is turned on
+- Turning Rebuyable on and Purchaseable off is a good way of making moving doors and map parts work like normal; without locking on open and without being able to be manually opened with E. Use this with doors handled by buttons
+
 ### Gallery
 ![](http://i.imgur.com/6uNm5b9.png)
 
