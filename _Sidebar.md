@@ -8,26 +8,26 @@
 
 [Door Locker](https://github.com/Zet0rz/nzombies/wiki/Door-Locker-Tool)
 
-Random Box Spawnpoint
+[Random Box Spawnpoint](https://github.com/Zet0rz/nzombies/wiki/Random-Box-Tool)
 
 [Weapon Buy Placer](https://github.com/Zet0rz/nzombies/wiki/Weapon-Buy-Tool)
 
 [Perk Machine Placer](https://github.com/Zet0rz/nzombies/wiki/Perk-Machine-Tool)
 
-Barricade Creator
+[Barricade Creator](https://github.com/Zet0rz/nzombies/wiki/Barricade-Tool)
 
-Electricity Switch Placer
+[Electricity Switch Placer](https://github.com/Zet0rz/nzombies/wiki/Electricity-Tool)
 
-Invisible Block Spawner
+[Invisible Block Spawner](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
 
-Easter Egg Placer
+[Easter Egg Placer](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool)
 
-Map Settings
+[Map Settings](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
 
 ### Advanced Tools
 
-Nav Locker Tool
+[Nav Locker Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
 
-Nav Grouping Tool
+[Nav Grouping Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Grouping-Tool)
 
-Spawn Test Zombie
+[Spawn Test Zombie](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
