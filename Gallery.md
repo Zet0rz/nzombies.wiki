@@ -17,3 +17,7 @@ _Buying Double Tap_
 ![](http://i.imgur.com/CB5dPwh.jpg)
 
 _Surrounded!_
+
+![](http://i.imgur.com/2gohHwg.png)
+
+_The new multi-tool, currently set to the Perk Tool and showing the dropdown of all perks_
