@@ -24,6 +24,8 @@
 
 [Map Settings](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
 
+[Prop Remover](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
+
 ### Advanced Tools
 
 [Nav Locker Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
