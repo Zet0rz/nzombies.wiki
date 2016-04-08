@@ -11,9 +11,33 @@ The Steam Workshop doesn't allow .txt files to be uploaded to the Workshop, neit
 
 This is probably easy for many who has done it before. Basically you would just go to `/garrysmod/addons` and create a new folder by any name there.
 
-(Picture coming)
+![](http://i.imgur.com/KXoxzdi.png)
 
-__The folder needs the following:__
+__The folder needs the following in the end:__
 - Your config in `youraddon/lua/nz`
 - If you have an edited navmesh file, that file in `youraddon/maps`
 - An `addon.json` or `addon.txt` in the root folder of your addon `/youraddon`
+
+### 2) Converting your Config file
+
+This only applies if your config file is not already a .lua file. nZombies saves configs as .txt, but as mentioned before, The Workshop doesn't allow these files. You can very easily convert it to a .lua file though. All you have to do is rename the file extension to `.lua` instead of `.txt`
+
+![](http://i.imgur.com/Ehc795x.png)
+
+Don't worry about the file type, the gamemode can read these just as well. In fact all official configs shipped with the gamemode are in .lua format. If you don't see the file extension, [see this guide on how to turn them on.](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html)
+
+### 3) Adding your Navmesh file (if applicable)
+
+This only applies if your Config plays on a map that doesn't have a navmesh or it uses one that has been edited. You will need to grab this new .nav file from `garrysmod/maps/mapname.nav` and move it to `youraddon/maps/mapname.nav`. 
+
+![](http://i.imgur.com/judKcfp.png)
+
+The navmesh may conflict with other addons' navmesh files if they also have one for this map, so be sure to disable all addons that may do this before you play.
+
+### 4) Uploading
+
+This is the final step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation)
+
+### Done!
+
+If you've done it correctly, your addon should now be on The Workshop, and you can add more pictures and a description to it if you want. If done correctly, the map should also appear in-game in your Load Config interface with the label _"Workshop"_ under the map status.
