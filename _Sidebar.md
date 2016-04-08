@@ -6,6 +6,8 @@
 
 [Good Map Practices](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices)
 
+[Creating a Map Script](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices) _(Advanced)_
+
 [Uploading and Sharing](https://github.com/Zet0rz/nzombies/wiki/Uploading-a-Config-to-the-Workshop)
 
 ### Basic Tools
