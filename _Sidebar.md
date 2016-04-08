@@ -1,3 +1,13 @@
+### Map Creation Process
+
+[Choosing a good map](https://github.com/Zet0rz/nzombies/wiki/Choosing-a-good-map)
+
+[Using Creative Mode](https://github.com/Zet0rz/nzombies/wiki/Using-Creative-Mode)
+
+[Good Map Practices](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices)
+
+[Uploading and Sharing](https://github.com/Zet0rz/nzombies/wiki/Uploading-to-the-Workshop)
+
 ### Basic Tools
 
 [Zombie Spawn Creator](https://github.com/Zet0rz/nzombies/wiki/Zombie-Spawn-Tool)
