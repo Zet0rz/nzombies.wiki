@@ -1,1 +1,1 @@
-- Reserved until tool is updated with new settings -
+Reserved for when the tool has been finalized.
