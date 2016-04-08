@@ -36,6 +36,8 @@
 
 [Invisible Block Spawner](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
 
+[Invisible Wall Creator](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool)
+
 [Easter Egg Placer](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool)
 
 [Map Settings](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
