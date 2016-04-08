@@ -7,7 +7,7 @@ Navigation Mesh data is stored in a NAV file corresponding to the map file (.bsp
 
 Source: https://developer.valvesoftware.com/wiki/Navigation_Meshes
 
-The zombies in the gamemode use the same system, so i recommend reading the linked article carefully.
+The zombies in the gamemode use the same system, so i recommend reading the linked article as an introduction.
 
 ## Navmesh creation
 
