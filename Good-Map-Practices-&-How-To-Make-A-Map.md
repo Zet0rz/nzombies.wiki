@@ -17,6 +17,7 @@ Once you've envisioned how it is you want the map to look, the first step in the
 * Quick Revive
 * (OPTIONAL) 1 Easter egg location (I put one Easter egg in every purchasable area)
 * The doorway to the next area
+
 Including these things will help your map feel more CoD-like and boost player immersion. The more immersed the player is, the more they'll like the map (or your config- depending on how knowledgeable they are about nZombies).
 
 # After You're Comfortable With The Starting Area
