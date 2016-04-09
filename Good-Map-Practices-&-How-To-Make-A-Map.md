@@ -9,14 +9,14 @@ Third is to plan the map out in your head. Formulate how you want to configure e
 
 # Getting To The Nitty-Gritty Of It
 Once you've envisioned how it is you want the map to look, the first step in the process of making it so is to **create your spawn area**. Included in this spawn area (it should be a fairly sizable area) will be:
--At least 4 _player_ spawns (including more will increase how many players can play at a time, if it's an expansive map, add more player spawns in)
--3 to 4 barricades with 1-2 zombie spawns for each barricade (I prefer 3 barricades with 2 zombie spawns for each)
--1 to 2 special spawns (for Who's Who and Hellhound spawning- DO NOT put these behind barricades!)
--2 wall buys (CoD has these for 500 to purchase, but depending on the weapon pack you are using, you may not find equally shitty guns, so increasing the price to 1000 points is okay- I do this for all of my maps)
--1 Random box spawn
--Quick Revive
--(OPTIONAL) 1 Easter egg location (I put one Easter egg in every purchasable area)
--The doorway to the next area
+* -At least 4 _player_ spawns (including more will increase how many players can play at a time, if it's an expansive map, add more player spawns in)
+* -3 to 4 barricades with 1-2 zombie spawns for each barricade (I prefer 3 barricades with 2 zombie spawns for each)
+* -1 to 2 special spawns (for Who's Who and Hellhound spawning- DO NOT put these behind barricades!)
+* -2 wall buys (CoD has these for 500 to purchase, but depending on the weapon pack you are using, you may not find equally shitty guns, so increasing the price to 1000 points is okay- I do this for all of my maps)
+* -1 Random box spawn
+* -Quick Revive
+* -(OPTIONAL) 1 Easter egg location (I put one Easter egg in every purchasable area)
+* -The doorway to the next area
 Including these things will help your map feel more CoD-like and boost player immersion. The more immersed the player is, the more they'll like the map (or your config- depending on how knowledgeable they are about nZombies).
 
 # After You're Comfortable With The Starting Area
