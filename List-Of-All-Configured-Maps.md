@@ -3,9 +3,9 @@ To be kept in alphabetical order, all known maps that have config files on gamem
 * de_cherno - Workshop
 * gm_scrapmetal - Workshop
 * mu_future_apt - Workshop
-* ttt_casino_b2 - Workshop
-* ttt_kosovos - Workshop
-* ttt_rooftops_2016_v1 - Workshop
+* ttt_casino_b2 - Included
+* ttt_kosovos - Included
+* ttt_rooftops_2016_v1 - Included
 * zs_abandoned_factory - Workshop
 * zs_dl_powercliff - Workshop
 * zs_infected_facility_redone - Workshop
