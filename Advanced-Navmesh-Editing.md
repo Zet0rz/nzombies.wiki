@@ -10,5 +10,8 @@ You can improve this behaviour by setting the `NAV_MESH_JUMP` attribute on a nav
 
 Zombies that enter a nav area with the jump attribute set will jump immediately on entering.
 
+**Example:**
+
 ![Example](http://i.imgur.com/AU5n3Zy.jpg?1)
+
 A Zombie entering the crossed(jump attribute set) mesh from the floor would jump on top of the boat. A zombie entering the navmesh from on top of the boat would **not** jump down. That means those jumps only work in one direction(up). However there is a way to make jumps in multiple directions. If you want a zombie to jump all ways the navmesh must be placed on flat ground, so that every adjacent mesh is on the same level.
