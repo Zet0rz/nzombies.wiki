@@ -51,3 +51,7 @@
 [Nav Grouping Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Grouping-Tool)
 
 [Spawn Test Zombie](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
+
+### Other
+
+[List Of Maps](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
