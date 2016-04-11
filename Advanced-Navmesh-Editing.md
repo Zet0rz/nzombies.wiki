@@ -1,7 +1,7 @@
 ## Attributes
 
 There are several attributes that can be applied to single nav areas, that will have impact on the zombies behaviour.
-While there are many attributes you can set on nav areas the following section will only list those that have impact on zombies.
+While there are many attributes you can set on nav areas the following sections will only list those that have impact on zombies.
 
 ### Jumping
 
