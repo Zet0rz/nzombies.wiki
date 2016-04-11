@@ -7,5 +7,6 @@ To be kept in alphabetical order, all known maps that have config files on gamem
 * ttt_kosovos
 * ttt_rooftops_2016_v1
 * zs_abandoned_factory
-* zs_powercliff
+* zs_dl_powercliff
+* zs_infected_facility_redone
 * zs_sludge
