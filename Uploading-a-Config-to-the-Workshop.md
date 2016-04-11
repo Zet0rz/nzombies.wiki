@@ -36,7 +36,7 @@ The navmesh may conflict with other addons' navmesh files if they also have one 
 
 ### 4) Uploading
 
-This is the final step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation)
+This is the final step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation) If the first option is confusing, [try this one here.](https://www.facepunch.com/showthread.php?t=1281679)
 
 ### Done!
 
