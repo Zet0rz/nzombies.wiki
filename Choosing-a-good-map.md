@@ -20,3 +20,28 @@ There are typically not many extremely good laid-out maps that work perfectly fo
 ![](http://i.imgur.com/oHhNP7w.jpg)
 
 _The Nuketown Zombies map turning otherwise open areas much more close-quarter with debris._
+
+
+## Map Sizes
+
+One of the main thing about Zombies is the progression that comes with buying new rooms and areas after killing enough zombies to be able to afford it. For this reason, small maps work less well than larger maps, where you have space for more exploration and progression. You do not however want _extremely_ large maps though, as that can be too many rooms to be able to have an overview over. That being said, you cannot pick a too big map as you can just limit the playing area with props, effectively making the map smaller. 
+
+![](http://i.imgur.com/NI6S8kQ.jpg)
+
+_The map ttt_casino_b2 which has a good size. The top-right corridors are blocked off and used as zombie spawn areas._
+
+Of course, you will want the map to be __optimized and playable__ in Garry's Mod by itself to give a good experience, regardless of the gamemode.
+
+## Atmosphere
+
+A good atmosphere doesn't necessarily mean a run-down, post apocalyptic setting. It can be a fine sunny day if it fits the map. The kind of atmosphere you'll want to avoid though are the _silly_ ones. Maps like Mario-based maps won't fit the theme of undead soldiers. You'll want something a bit more realistic, at least in the sense of setting. 
+
+![](http://i.imgur.com/GSp47Ai.jpg)
+
+_ttt_rooftops_2016_v1, a map that is very good looking._
+
+With all that said though, you also have tools to help with the atmosphere. Firstly you have all the props you can place. If you want a map to look more run-down, place cabinets that have fallen over or a lot of Fire Effects. You can change the general brightness and look of the map with the Color Correct Editor. The Fog and Special Fog Editors edit the way the fog is rendered in normal and special rounds respectively. The Sky Editor allows you to override the skybox on the map and turn it into any other texture or color. These editors work just like the ones in Sandbox where you have to hold C and right-click the entity to edit its properties. With all of these together, it's possible to make a day-time map look like night.
+
+![](http://i.imgur.com/JFqzJ4K.png)
+
+_Making ttt_67thway_rework_b1 look like it's night time._
