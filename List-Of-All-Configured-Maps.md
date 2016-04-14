@@ -3,7 +3,7 @@ To be kept in alphabetical order, all known maps that have config files on gamem
 
 _Todo: Add links to maps listed_
 
-**Included Maps**
+**Included Map Configs**
 * ttt_casino_b2 - Included
 * ttt_kosovos - Included
 * ttt_rooftops_2016_v1 - Included
