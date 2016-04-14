@@ -3,12 +3,15 @@ To be kept in alphabetical order, all known maps that have config files on gamem
 
 _Todo: Add links to maps listed_
 
-* de_cherno - Workshop
-* gm_scrapmetal - Workshop
-* mu_future_apt - Workshop
+**Included Maps**
 * ttt_casino_b2 - Included
 * ttt_kosovos - Included
 * ttt_rooftops_2016_v1 - Included
+
+**Maps that can be found via Workshop**
+* de_cherno - Workshop
+* gm_scrapmetal - Workshop
+* mu_future_apt - Workshop
 * zs_abandoned_factory - Workshop
 * zs_dl_powercliff - Workshop
 * zs_infected_facility_redone - Workshop
