@@ -10,7 +10,9 @@
 
 [Advanced Navmesh Editing](https://github.com/Zet0rz/nzombies/wiki/Advanced-Navmesh-Editing)
 
-[Creating a Map Script](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices) _(Advanced)_
+[Creating a Basic Map Script](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting) _(Advanced)_
+
+[Advanced Map Scripts](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced) _(Advanced)_
 
 [Uploading and Sharing](https://github.com/Zet0rz/nzombies/wiki/Uploading-a-Config-to-the-Workshop)
 
@@ -45,6 +47,8 @@
 [Prop Remover](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
 
 ### Advanced Tools
+
+[Nav Editor](https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
 
 [Nav Locker Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
 
