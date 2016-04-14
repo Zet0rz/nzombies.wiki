@@ -1,7 +1,7 @@
 TODO Page by ScriptnLua. I am not able to add images, but please feel free to add sections and images to this as I cannot with a chromebook.
 
 #Creative Mode
-    Creative mode is what you will use to create/fix maps for nZombies. Note that only admins/superadmins will be able to go into creative mode unless you are put in creative mode by another admin/superadmin(?) For tutorials on each tool, select the pages to the right.
+Creative mode is what you will use to create/fix maps for nZombies. Note that only admins/superadmins will be able to go into creative mode unless you are put in creative mode by another admin/superadmin(?) For tutorials on each tool, select the pages to the right.
 
 
 #Commands
