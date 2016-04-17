@@ -30,10 +30,12 @@ You will need to remove those areas by using the `nav_delete` command in console
 **Examples:**
 
 Example 1 Fences/Rails
+
 Before & After:
 ![blocked_1](http://images.akamai.steamusercontent.com/ugc/434946477075380160/420F746555121E6A68BA924B5462A6779395B1A3/)![blocked_1_after](http://images.akamai.steamusercontent.com/ugc/434946477075388733/5359DE6A0D66614FD79D8241C0E0E36AFDA35FDE/)
 
 Example 2 Poles
+
 Before & After:
 ![blocked_2](http://images.akamai.steamusercontent.com/ugc/434946477075385166/F1E0C7587B0B524E6ECFAE323FAC5941B930A801/)
 ![blocked_2_after](http://images.akamai.steamusercontent.com/ugc/434946477075391747/A38ACA1888C1E6FD183431129DAC76B87F14596D/)
