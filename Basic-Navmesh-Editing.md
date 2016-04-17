@@ -25,18 +25,15 @@ First of all make sure that `nav_edit` is set to `1` or you won't be able to see
 
 Sometimes the auto generation will generate areas under objects and therefore marks them as walk-able for bots even though they can't walk through the object. Once again you need to delete this areas and leave a clear space around those objects so bots can evade them. Most often you will see this at corners of rails.
 
-You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the nav editor toot (TODO: reference)
+You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the nav editor tool (TODO: reference)
 
-**Examples: **
+**Examples:**
 
-Before:
-![blocked_1](http://images.akamai.steamusercontent.com/ugc/434946477075380160/420F746555121E6A68BA924B5462A6779395B1A3/)
+Example 1 Fences/Rails
+Before & After:
+![blocked_1](http://images.akamai.steamusercontent.com/ugc/434946477075380160/420F746555121E6A68BA924B5462A6779395B1A3/)![blocked_1_after](http://images.akamai.steamusercontent.com/ugc/434946477075388733/5359DE6A0D66614FD79D8241C0E0E36AFDA35FDE/)
 
-After:
-![blocked_1_after](http://images.akamai.steamusercontent.com/ugc/434946477075388733/5359DE6A0D66614FD79D8241C0E0E36AFDA35FDE/)
-
-Before:
+Example 2 Poles
+Before & After:
 ![blocked_2](http://images.akamai.steamusercontent.com/ugc/434946477075385166/F1E0C7587B0B524E6ECFAE323FAC5941B930A801/)
-
-After:
 ![blocked_2_after](http://images.akamai.steamusercontent.com/ugc/434946477075391747/A38ACA1888C1E6FD183431129DAC76B87F14596D/)
