@@ -18,3 +18,5 @@ The auto generated navmesh is enough to make the zombies move, but since its aut
 ## Navmesh Editing
 
 It's highly recommended to apply the information of the following sections to your navmesh, to lower the chance of zombies getting stuck.
+
+First of all make sure that `nav_edit` is set to `1` or you won't be able to see your changes.
