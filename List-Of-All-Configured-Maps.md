@@ -7,6 +7,7 @@ _Todo: Add links to maps listed_
 * ttt_casino_b2 - Included
 * ttt_kosovos - Included
 * ttt_rooftops_2016_v1 - Included
+* dod_u471_b2 - Included
 
 **Maps/Map Configs that can be found via Workshop**
 * de_cherno - Workshop
