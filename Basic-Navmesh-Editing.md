@@ -16,3 +16,5 @@ To create a navmesh you can press the generate navmesh button in the settings dr
 The auto generated navmesh is enough to make the zombies move, but since its auto generated it will have some issues. Read the following sections to learn who to resolve those issues.
 
 ## Navmesh Editing
+
+It's highly recommended to apply the information of the following sections to your navmesh, to lower the chance of zombies getting stuck.
