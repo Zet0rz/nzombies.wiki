@@ -4,10 +4,10 @@ To be kept in alphabetical order, all known maps that have config files on gamem
 _Todo: Add links to maps listed_
 
 **Included Map Configs**
+* dod_u471_b2 - Included
 * ttt_casino_b2 - Included
 * ttt_kosovos - Included
 * ttt_rooftops_2016_v1 - Included
-* dod_u471_b2 - Included
 
 **Maps/Map Configs that can be found via Workshop**
 * de_cherno - Workshop
