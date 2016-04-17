@@ -39,7 +39,7 @@ Example 2 Poles:
 
 ### Unreachable areas
 
-There will be some areas on top of objects or walls that are not reachable by bots (and players), they should be removed by using nav_delete or the delete mode in the nav editor.
+There will be some areas on top of objects or walls that are not reachable by bots (and players), they should be removed by using `nav_delete` or the delete mode in the nav editor.
 
 **Examples:**
 
