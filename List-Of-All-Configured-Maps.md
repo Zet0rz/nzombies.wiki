@@ -18,4 +18,4 @@ _Todo: Add links to maps listed_
 * zs_infected_facility_redone - Workshop
 * zs_sludge - Workshop
 
--WIP-
+-WIP- (Maps/Configs will be added over time)
