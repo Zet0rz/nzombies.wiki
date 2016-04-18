@@ -1,7 +1,7 @@
 TODO Page by ScriptnLua. I am not able to add images, but please feel free to add sections and images to this as I cannot with a chromebook.
 
-#Creative Mode
-Creative mode is what you will use to create/fix maps for nZombies. Note that only admins/superadmins will be able to go into creative mode unless you are put in creative mode by another admin/superadmin(?) For tutorials on each tool, select the pages to the right.
+# What is Creative Mode?
+Creative mode is what you will use to create map configs for nZombies. A config is essentially the save file that defines where all nZombies map entities are placed as well as data for them. These are built in Creative Mode and will be saved as a .txt file in `garrysmod/data/nz/`. Creative Mode is accessed by pressing the Creative Mode button in the F1 menu, or by typing `/create`. Note that you __need to be a SuperAdmin__ to be able to use many of the Creative Mode features.
 
 
 #Commands
