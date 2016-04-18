@@ -10,7 +10,7 @@
 
 [Advanced Navmesh Editing](https://github.com/Zet0rz/nzombies/wiki/Advanced-Navmesh-Editing)
 
-[Creating a Basic Map Script](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting) _(Advanced)_
+[Creating a Map Script](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting) _(Advanced)_
 
 [Advanced Map Scripts](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced) _(Advanced)_
 
