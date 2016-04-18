@@ -1,4 +1,4 @@
-# As the title suggests
+# As the Title Suggests
 To be kept in alphabetical order, all known maps that have config files on gamemode launch (either on workshop or included with the gamemode).
 
 _Todo: Add links to maps listed_
@@ -13,7 +13,7 @@ _Todo: Add links to maps listed_
 * de_cherno - Workshop
 * gm_scrapmetal - Workshop
 * mu_future_apt - Workshop
-* zs_abandoned_factory - Workshop
+* zs_abandoned_factory - http://steamcommunity.com/sharedfiles/filedetails/?id=304619247
 * zs_dl_powercliff - Workshop
 * zs_infected_facility_redone - Workshop
 * zs_sludge - Workshop
