@@ -60,4 +60,4 @@
 
 [List Of Maps](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
 
-[In-game Chat Commands](https://github.com/Zet0rz/nzombies/wiki/Chat-Commands)
+[In-Game Chat Commands](https://github.com/Zet0rz/nzombies/wiki/Chat-Commands)
