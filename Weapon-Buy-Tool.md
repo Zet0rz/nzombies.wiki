@@ -31,4 +31,4 @@ The cost of the weapon. Buying the weapon on the wall requires you to pay this a
 _A Weapon Buy of an AUG._
 
 ### Notice:
-If you are unable to see the wallbuy, enter the developer console and type nz_outlinedetail 1 (default is 4). This will display a model instead of a halo.
+If you are unable to see the wallbuy, enter the developer console and type nz_outlinedetail 0 (default is 4). This will display a model instead of a halo.
