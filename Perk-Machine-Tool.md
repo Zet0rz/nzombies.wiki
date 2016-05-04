@@ -3,7 +3,7 @@ The Perk Machine Placer allows you to place down Perk Machines that give the pla
 
 
 
-![The tool's interface](http://i.imgur.com/2gohHwg.png)
+![The tool's interface](http://i.imgur.com/7SRKxBA.png)
 
 _The dropdown containing all base perks._
 
