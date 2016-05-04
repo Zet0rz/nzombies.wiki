@@ -3,7 +3,7 @@ The Door Locker tool is what you use to set prices on doors or props. When shot 
 
 
 
-![The tool's interface](http://i.imgur.com/m84aOVM.png)
+![The tool's interface](http://i.imgur.com/oGzOlqv.png)
 
 _The tool's interface when viewed with Advanced Mode._
 
@@ -32,14 +32,6 @@ When set, this door can be bought by players. When not set, it will prevent play
 - __Rebuyable?__ _(Advanced)_
 
 When set, the door will be able to be bought multiple times. This will make it possible to close doors again, but is primarily used for _buttons_ that needs to be able to bought multiple times (such as an elevator button). This defaults to __off__.
-
-- __Group 1 ID__ _(Advanced)_
-
-When set, the Navgroup with this ID will merge with the group with the ID set in __Group 2 ID__. When not set, this will do nothing. Only use these settings if you have Navgroups that do not span across doors. This defaults to __""__.
-
-- __Group 2 ID__ _(Advanced)_
-
-When set, the Navgroup with this ID will merge with the group with the ID set in __Group 1 ID__. When not set, this will do nothing. Only use these settings if you have Navgroups that do not span across doors. This defaults to __""__.
 
 ### Tool and Controls
 
