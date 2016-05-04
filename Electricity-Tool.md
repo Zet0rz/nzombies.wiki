@@ -9,3 +9,8 @@ _The electricity switch as seen in-game._
 
 - Left Click: Place an Electricity Switch at the wall you're looking at
 - Right Click: Remove the Electricity Switch you're looking at.
+
+### Tips and Tricks
+
+- Creating no Electricity Switch in a config will make the power silently turn on at the start of the game
+- All perks require power, with the exception of Quick Revive when playing solo
