@@ -2,6 +2,10 @@
 
 On this page you will find various tips and tricks on how to improve or achieve certain aspects of mapping. It will guide you through building in a specific way, that will make the map play differently, despite the changes seeming small. You will learn methods and special ways of using the tools at your disposal to make your map more unique than just the standard door-room-spawnpoint configs.
 
+Here's a list of things you can find on this page:
+- Double Door Method: Locking rooms rather than doors
+- Zombie Shortcuts: Making shortcuts for Zombies to travel through
+
 ## The Double Door Method
 
 The Double Door Method is not about actual double-doors. It is a special way to achieve a way of playing a map, in which buying a door doesn't just unlock that door, but rather an entire room regardless of which side you buy it from. Here's an example of a simple map that does __not__ use this method:
