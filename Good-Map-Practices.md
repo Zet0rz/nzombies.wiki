@@ -1,1 +1,15 @@
-1. Do tons of playtesting.
+# Good Map Practices
+
+On this page you will find various tips and tricks on how to improve or achieve certain aspects of mapping. It will guide you through building in a specific way, that will make the map play differently, despite the changes seeming small. You will learn methods and special ways of using the tools at your disposal to make your map more unique than just the standard door-room-spawnpoint configs.
+
+## The Double Door Method
+
+The Double Door Method is not about actual double-doors. It is a special way to achieve a way of playing a map, in which buying a door doesn't just unlock that door, but rather an entire room regardless of which side you buy it from. Here's an example of a simple map that does __not__ use this method:
+
+![](http://i.imgur.com/Mj9Vyys.png)
+
+In this map, if you open all doors in a certain direction, you will end up with all rooms opened, but one rather pointless door left. Buying this door has no real purpose, as it just leads back to the spawn room. However using the Double Door Method, you can make each door open a _room_ rather than just a door. This is an example of the same map but using this method:
+
+![](http://i.imgur.com/Mx41jSZ.png)
+
+In this, each room has two doors seperating them. The doors of the same colors are linked together and will open at the same time. With this method, when you open a certain direction you will be left with the last red door. But this last door is linked to the one leading back to the spawn room. Buying the either red door will also remove the last pointless door; regardless of which side you bought it from. Another good thing to remember too is that you __will never see these double doors in gameplay__. During gameplay you will always only see this one red door from where the arrow is. You will never see the blue one, as that one will have opened before you could even step foot into this room giving vision. This of course does not apply to transparent doors such as fences.
