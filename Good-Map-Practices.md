@@ -17,3 +17,11 @@ In this map, if you open all doors in a certain direction, you will end up with 
 ![](http://i.imgur.com/Mx41jSZ.png)
 
 In this, each room has two doors seperating them. The doors of the same colors are linked together and will open at the same time. With this method, when you open a certain direction you will be left with the last red door. But this last door is linked to the one leading back to the spawn room. Buying the either red door will also remove the last pointless door; regardless of which side you bought it from. Another good thing to remember too is that you __will never see these double doors in gameplay__. During gameplay you will always only see this one red door from where the arrow is. You will never see the blue one, as that one will have opened before you could even step foot into this room giving vision. This of course does not apply to transparent doors such as fences.
+
+## Zombie Shortcuts
+
+In many maps, some areas are overpowered and allow players to easily just loop the entire map without any danger. In some maps, you even have too many short routes but want the config to only have a few longer routes. But blocking these off completely, just results in the problem of too big looping routes. __Zombie shortcuts__ can help make these better. Here's an example of a Zombie shortcut:
+
+![](http://i.imgur.com/07ktsZX.jpg)
+
+Using a combination of a Barricade with __no planks__, but __with jump animations__, an Invisible Wall, and a prop to give some visual indication in-game, you can achieve a shortcut that only Zombies can pass through. The Invisible Wall will block any player from jumping over the prop. The Barricade will, since it has no planks, instantly trigger the climb animations on the Zombies passing it, and will also nocollide them for the duration, making them walk through the invisible wall. The prop isn't needed, but without it, players will think they can just run through and zombies will also awkwardly climb in mid-air.
