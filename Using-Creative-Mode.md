@@ -3,11 +3,21 @@ TODO Page by ScriptnLua. I am not able to add images, but please feel free to ad
 # What is Creative Mode?
 Creative mode is what you will use to create map configs for nZombies. A config is essentially the save file that defines where all nZombies map entities are placed as well as data for them. These are built in Creative Mode and will be saved as a .txt file in `garrysmod/data/nz/`. Creative Mode is accessed by pressing the Creative Mode button in the F1 menu, or by typing `/create`. Note that you __need to be a SuperAdmin__ to be able to use many of the Creative Mode features.
 
+## Creating a Config
+Creating the config requires utilizing the tools at your disposal. You will spawn with a Physgun and a Toolgun, which will help you build the config _(If you do not spawn with these, try suiciding and respawning)_. In Creative Mode you can noclip by pressing the normal noclip button (Default: V). Holding Q will, similarly to Sandbox, give you a __Spawn Menu__ for as long as you hold it. With this you can spawn in props that will be saved with your config. If you hold the Toolgun, holding Q will give you the __Tool Menu__. For the usage of each tool, see the tool pages on the sidebar to the right.
 
-#Commands
-Commands are very useful in creative mode. All creative mode commands are listed below
-- F1 : this key toggles the menu seen when first joining a map
-- /create : toggles creative mode
-- /save : saves a current map config (TODO: add image on line below with the save name prompt as well as an image on the same line using the gui way to save)
-- /load : loads a map config from saved map configs (TODO: add image on line below with load menu as well as an image on the same line using the gui way to load)
-- /revive : revives yourself if you've been downed. This only works in Creative mode.
+To get a config working, you will need to place Player Spawnpoints, Zombie Spawnpoints, and Special Zombie Spawnpoints. You will also need a Navmesh. For any given game, the config will need as many Player Spawnpoints as there are players in the server, so fill your config with plenty. Zombie Spawnpoints are required to actually spawn zombies. They activate based on range to players, so make sure you always have some nearby any playable area. Special Zombie Spawnpoints __need__ to be placed inside the playable area, as these spawn Hellhounds and also __respawns players__. The rest of the tools are optional, but are highly recommended to get the best experience when playing your config as possible.
+
+### Controls
+- F1: Toggles Menu Bar (top of screen)
+- Q (When holding Physgun): Opens Spawn Menu
+- Q (When holding Toolgun): Opens Tool Menu
+- C: Opens Context Menu (Like Sandbox)
+- Z: Undoes last entity you spawned
+
+### Commands
+Commands are very useful in creative mode. Commands are used by putting them in chat. All creative mode commands are listed below.
+- /create: Toggles Creative Mode
+- /save: Opens Save Config interface
+- /load: Opens Config Loader interface
+- /revive: Revives yourself if you're downed. Can be followed by a name to revive that player instead
