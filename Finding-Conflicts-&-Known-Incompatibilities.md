@@ -11,7 +11,10 @@ Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain ot
 
 A list of hooks can be put into the console by putting this into it: `lua_run PrintTable(hook.GetTable())`. Use this list to look for hooks that are not related to nZombies. The following categories you'll want to look at are these:
 
-- __PlayerUse, FindUseEntity__: Related to pressing E on stuff
-- __CreateMove__: Related to movement (Panzerclaw grab, downed movement block)
+Hook | Related Effects
+---|---
+PlayerUse | Related to pressing E on stuff.
+FindUseEntity | Which entity is being triggered with E.
+CreateMove | Related to movement (Panzerclaw grab, downed movement block).
 
 After finding a hook you may think could be the cause, try to figure out which addon might have named their hooks like this, disable it, and retry the gamemode. If you found a culprit, add it to this list so we can keep track of incompatibilities. Be sure to put which addon it is from, what the hook is called, and what it prevents from working.
