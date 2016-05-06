@@ -11,7 +11,11 @@ Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain ot
 
 ### Finding conflicts
 
-A list of hooks can be put into the console by putting this into it: `lua_run PrintTable(hook.GetTable())`. Use this list to look for hooks that are not related to nZombies. The following categories you'll want to look at are these:
+A list of hooks can be put into the console by putting this into it: 
+
+`lua_run PrintTable(hook.GetTable())`
+
+Use this list to look for hooks that are not related to nZombies. The following categories you'll want to look at are these:
 
 Hook | Related Effects
 ---|---
