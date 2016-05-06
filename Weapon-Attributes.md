@@ -1,4 +1,6 @@
-# Weapon Attributes
+## Table of Contents
+1. Defining a Wonder Weapon
 
-* To define a weapon as a wonder weapon, type `SWEP.NZWonderWeapon = true` into it's file.
-* More to come, I think :P
+***
+
+1. To define a weapon as a wonder weapon, type `SWEP.NZWonderWeapon = true` into it's file.
