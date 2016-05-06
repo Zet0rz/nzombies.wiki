@@ -1,8 +1,10 @@
 Some addons may block critical hooks that are used by this gamemode. Hooks are functions that are run on certain events, but any of these returning anything prevents any other hook from running afterwards. This means that stuff will not work without causing errors. Firstly, here is a list of all known addons that cause conflicts with this gamemode. If you find any more, be sure to add them to this list.
 
-- __Playable Piano:__ _(Hook: "InstrumentChairModelHook")_ Prevents buying doors and certain other entities.
-- __Black Ops Teaser Weapon Pack:__ Prevents switching weapons.
-- __Enhanced Stealth Mod:__ Prevents HUD from showing.
+ Addon | Hook | Effect
+--- | --- | --- 
+Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain other entities.
+| Black Ops Teaser Weapon Pack | N/A | Prevents switching weapons.
+| Enhanced Stealth Mod | N/A | Prevents HUD from showing.
 
 
 ### Finding conflicts
