@@ -1,5 +1,7 @@
 Some addons may block critical hooks that are used by this gamemode. Hooks are functions that are run on certain events, but any of these returning anything prevents any other hook from running afterwards. This means that stuff will not work without causing errors. Firstly, here is a list of all known addons that cause conflicts with this gamemode. If you find any more, be sure to add them to this list.
 
+### Known Incompatibilities
+
  Addon | Hook | Effect
 --- | --- | --- 
 Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain other entities.
