@@ -15,12 +15,13 @@ A list of hooks can be put into the console by putting this into it:
 
 `lua_run PrintTable(hook.GetTable())`
 
-Use this list to look for hooks that are not related to nZombies. The categories you'll want to look at are these:
+Use this list to look for hooks that are not related to nZombies. You'll want to look for those under the category that relates to the issue. Here's a quick reference for what hooks are the most common to have trouble with.
 
 Hook | Related Effects
 ---|---
 PlayerUse | Related to pressing E on stuff.
 FindUseEntity | Which entity is being triggered with E.
 CreateMove | Related to movement (Panzerclaw grab, downed movement block).
+HUDPaint | HUD Elements
 
 After finding a hook you may think could be the cause, try to figure out which addon might have named their hooks like this, disable it, and retry the gamemode. If you found a culprit, add it to this list so we can keep track of incompatibilities. Be sure to put which addon it is from, what the hook is called, and what it prevents from working.
