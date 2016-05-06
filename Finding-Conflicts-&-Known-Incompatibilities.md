@@ -1,0 +1,15 @@
+Some addons may block critical hooks that are used by this gamemode. Hooks are functions that are run on certain events, but any of these returning anything prevents any other hook from running afterwards. This means that stuff will not work without causing errors. Firstly, here is a list of all known addons that cause conflicts with this gamemode. If you find any more, be sure to add them to this list.
+
+- __Playable Piano:__ _(Hook: "InstrumentChairModelHook")_ Prevents buying doors and certain other entities.
+- __Black Ops Teaser Weapon Pack:__ Prevents switching weapons.
+- __Enhanced Stealth Mod:__ Prevents HUD from showing.
+
+
+### Finding conflicts
+
+A list of hooks can be put into the console by putting this into it: `lua_run PrintTable(hook.GetTable())`. Use this list to look for hooks that are not related to nZombies. The following categories you'll want to look at are these:
+
+- __PlayerUse, FindUseEntity__: Related to pressing E on stuff
+- __CreateMove__: Related to movement (Panzerclaw grab, downed movement block)
+
+After finding a hook you may think could be the cause, try to figure out which addon might have named their hooks like this, disable it, and retry the gamemode. If you found a culprit, add it to this list so we can keep track of incompatibilities. Be sure to put which addon it is from, what the hook is called, and what it prevents from working.
