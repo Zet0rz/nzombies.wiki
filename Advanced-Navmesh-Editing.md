@@ -6,7 +6,7 @@ While there are many attributes you can set on nav areas the following sections 
 ### Jumping
 
 While zombies have a build in jumping logic, that enables them to do basic jumping. This logic can fail sometimes especially on difficult(very high jumps).
-You can improve this behaviour by setting the `NAV_MESH_JUMP` attribute on a navmesh area. To do that look at the mesh in nav edit mode and use the `nav_jump` command. If you want to remove the attribute you can use the `nav_no_jump` command.
+You can improve this behavior by setting the `NAV_MESH_JUMP` attribute on a navmesh area. To do that look at the mesh in nav edit mode and use the `nav_jump` command. If you want to remove the attribute you can use the `nav_no_jump` command.
 
 Zombies that enter a nav area with the jump attribute set will jump immediately on entering.
 
