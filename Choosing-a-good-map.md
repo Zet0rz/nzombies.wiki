@@ -13,13 +13,13 @@ There are some things that cause maps to be generally unplayable in terms of nZo
 
 __- Maps with water you need to cross__
 
-Nextbots cannot swim in Garry's Mod yet, and will rather just walk across the bottom. You can get aroundt his by blocking off the swimming areas so players can't get there. Zombies will also despawn if they are completely submerged, as to prevent them getting stuck forever.
+Nextbots cannot swim in Garry's Mod yet, and will rather just walk across the bottom. You can get around his by blocking off the swimming areas so players can't get there. Zombies will also despawn if they are completely submerged, as to prevent them getting stuck forever.
 
 __- Maps with ladders__
 
-Nextbots cannot climb ladders as of now. As a result, players can use them to get away from Zombies, or to places they can't even get to even by walking the long way around. They can also just stay on the middle of the ladder if it is tall enough and not be able to be hit. To prevent this, block off ladders with invisible walls and props. If the map is completely seperated by ladders _(such as ttt_magma)_, you may be out of hope. Zombies will however despawn if they can't get to players, so if you got spawnpoints on both sides of the ladders, you _may_ be able to get them to spawn there.
+Nextbots cannot climb ladders as of now. As a result, players can use them to get away from Zombies, or to places they can't even get to even by walking the long way around. They can also just stay on the middle of the ladder if it is tall enough and not be able to be hit. To prevent this, block off ladders with invisible walls and props. If the map is completely separated by ladders _(such as ttt_magma)_, you may be out of hope. Zombies will however despawn if they can't get to players, so if you got spawnpoints on both sides of the ladders, you _may_ be able to get them to spawn there.
 
-__- Maps with completely seperated areas (only connected by things Zombies can't use, like elevators)__
+__- Maps with completely separated areas (only connected by things Zombies can't use, like elevators)__
 
 This goes under the same as ladders. You will have to avoid these areas or place spawnpoints on both sides. In some rare cases _(such as the elevator in the Map Script of ttt_kosovos Breakout)_ there are intentionally no spawnpoints on the other end. Zombies will just stay up on the main floor until the players come back. Just remember to force players back so they can't stay there forever.
 
