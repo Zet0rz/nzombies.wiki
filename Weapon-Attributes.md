@@ -1,15 +1,44 @@
 ### Overview
-This is a page describing what and how this affects weapons you insert these properties into. This is sort of a tutorial, so follow along.
- 1. Download Notepad++ from http://notepad-plus-plus.org/
- 2. Find your weapon's file in `C:\Program Files (x86)\Steam\SteamApps\common\Garry's Mod\garrysmod\addons`
- 3. Right click on it and hit 'Edit With Notepad++'
+_This page is directed at developers who know what they're doing_.
+This page contains a list of things you can apply to your weapons that will modify their behaviour in nZombies. None of these things will change how it behaves in any other gamemode, and will not modify its general behaviour.
 
 ***
 
-### Table of Contents
-1. Defining a Wonder Weapon
+### List of Modifiers
+- Wonder Weapon
+- Pack-a-Punch Function
+- Pack-a-Punch Name
+- Pack-a-Punch Replacement _(Planned)_
 
 ***
 
-### Methods
-1. To define a weapon as a wonder weapon, type `SWEP.NZWonderWeapon = true` into it's file.
+### Wonder Weapon
+Marking a weapon as a Wonder Weapon makes it not appear in the box if a player is already carrying it, or another box has it after being bought. This will essentially, as long as cheats or scripts aren't used, make it so that there can only ever be one in the map at a time. It is applied like so:
+`SWEP.NZWonderWeapon = true`
+
+### Pack-a-Punch Function
+This function is run when the weapon is Pack-a-Punched. When this function exists on the weapon, it will be run once the weapon is Pack-a-Punched. It is created like so:
+```lua
+function SWEP:OnPap()
+    -- Do stuff
+    -- Return true to prevent default behaviour
+end
+```
+If true is returned, it will stop default Pack-a-Punch behaviour, such as modifying magazine size and applying attachments and materials _(Planned)_.
+
+### Pack-a-Punch Name
+This allows you to modify the name that appears on the HUD when a weapon is Pack-a-Punched. It can be applied like so:
+`SWEP.NZPaPName = "Some Name"` _(Planned)_
+
+Currently, the above way is planned to be the main, but as of now, they can be added via the external function:
+
+`AddPackAPunchName(class, papname)`
+
+`class` can also be a Display Name, and will then apply to all weapons that have this display name _(Not capital sensitive)_.
+
+### Pack-a-Punch Replacement
+_This is a planned feature and will not work yet._
+
+Setting this will allow you to set which weapon this one will be replaced with when Pack-a-Punched. When Pack-a-Punch is applied to the weapon, rather than modifying its magazine and attachments, it will completely replace it with another weapon set by this class. It will also blacklist the weapon set, making it unable to be gotten from the Random Box by default _(Will not remove from Random Box list if already added)_. If the weapon is invalid, it will do default behaviour.  It is set like so:
+
+`SWEP.NZPaPReplacement = "weapon_class"`
