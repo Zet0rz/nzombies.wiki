@@ -60,8 +60,8 @@
 
 [In-Game Chat Commands](https://github.com/Zet0rz/nzombies/wiki/Chat-Commands)
 
-[Weapon Properties](https://github.com/Zet0rz/nzombies/wiki/Weapon-Attributes)
-
 ### Dev & Debug
 
 [Conflicts & Incompatibilities](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
+
+[Weapon Properties](https://github.com/Zet0rz/nzombies/wiki/Weapon-Attributes)
