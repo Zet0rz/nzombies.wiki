@@ -64,4 +64,4 @@
 
 [Conflicts & Incompatibilities](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
 
-[Weapon Modifiers & Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Attributes)
+[Weapon Modifiers & Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
