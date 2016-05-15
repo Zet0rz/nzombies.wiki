@@ -21,3 +21,4 @@ Commands are very useful in creative mode. Commands are used by putting them in 
 - /save: Opens Save Config interface
 - /load: Opens Config Loader interface
 - /revive: Revives yourself if you're downed. Can be followed by a name to revive that player instead
+- /clean: Cleans up the map, removing all config-related entities and starts over fresh
