@@ -65,3 +65,9 @@
 [Conflicts & Incompatibilities](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
 
 [Weapon Modifiers & Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
+
+[Scripting Custom Perks](https://github.com/Zet0rz/nzombies/wiki/Custom-Perks)
+
+[Scripting Custom Bosses](https://github.com/Zet0rz/nzombies/wiki/Custom-Bosses)
+
+[Scripting Custom Zombies](https://github.com/Zet0rz/nzombies/wiki/Custom-Zombies)
