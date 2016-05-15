@@ -1,3 +1,1 @@
-Welcome to the nZombies wiki! Here are some useful links:
-
-[How to install nZombies (in 4 simple steps!)](https://github.com/Alig96/nzombies/wiki/How-to-install-nZombies)
+Welcome to the nZombies wiki! Here you will find help on all tools available in Creative Mode, tips and tricks on good map practices, and how to upload and share your configs with the world. Use the sidebar on the right to navigate.
