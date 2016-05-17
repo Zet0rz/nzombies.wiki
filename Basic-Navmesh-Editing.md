@@ -25,7 +25,7 @@ First of all make sure that `nav_edit` is set to `1` or you won't be able to see
 
 Sometimes the auto generation will generate areas under objects and therefore marks them as walk-able for bots even though they can't walk through the object. Once again you need to delete this areas and leave a clear space around those objects so bots can evade them. Most often you will see this at corners of rails.
 
-You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the nav editor tool (https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
+You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the nav editor tool ([[Nav-Editor-Tool|Tool Page]])
 
 **Examples:**
 
