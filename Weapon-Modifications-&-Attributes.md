@@ -9,6 +9,7 @@ This page contains a list of things you can apply to your weapons that will modi
 - Pack-a-Punch Function
 - Pack-a-Punch Name
 - Pack-a-Punch Replacement _(Planned)_
+- Max Ammo Function
 
 ***
 
@@ -42,3 +43,14 @@ _This is a planned feature and will not work yet._
 Setting this will allow you to set which weapon this one will be replaced with when Pack-a-Punched. When Pack-a-Punch is applied to the weapon, rather than modifying its magazine and attachments, it will completely replace it with another weapon set by this class. It will also blacklist the weapon set, making it unable to be gotten from the Random Box by default _(Will not remove from Random Box list if already added)_. If the weapon is invalid, it will do default behaviour.  It is set like so:
 
 `SWEP.NZPaPReplacement = "weapon_class"`
+
+### Max Ammo Function
+This function is run when max ammo is applied to the weapon. Max ammo gets applied to a weapon in the case of a Max Ammo drop, buying ammo off a wall, or getting the weapon from the box or from Pack-a-Punch. If this function exists, normal behaviour will not be run on the weapon. Creating this function works like so:
+
+```Lua
+function SWEP:NZMaxAmmo()
+	-- Do stuff
+end
+```
+
+Remember that normal behaviour will not be run if this function exists. That means you should refund all the ammo here as well, even if your function just does something that is supposed to be on top of ammo supply.
