@@ -20,7 +20,7 @@ Marking a weapon as a Wonder Weapon makes it not appear in the box if a player i
 ### Pack-a-Punch Function
 This function is run when the weapon is Pack-a-Punched. When this function exists on the weapon, it will be run once the weapon is Pack-a-Punched. It is created like so:
 ```lua
-function SWEP:OnPap()
+function SWEP:OnPaP()
     -- Do stuff
     -- Return true to prevent default behaviour
 end
