@@ -61,3 +61,17 @@ With all that said though, you also have tools to help with the atmosphere. Firs
 ![](http://i.imgur.com/JFqzJ4K.png)
 
 _Making ttt_67thway_rework_b1 look like it's night time._
+
+## Dead Ends/Optimal Spawnpoints
+
+For maps to work well you will need actual places zombies can spawn. Optimally, you'd want barricades blocking the area and not just some spawnpoint inside the playing area. However Garry's Mod doesn't have many maps or gamemodes that use random rooms or areas like these, which can somewhat limit the selection of maps.
+
+![](http://i.imgur.com/cQWPK15.png)
+
+_zs_subway, a map that has many small rooms suitable for zombie spawnpoints. Two rooms are highlighted in red in the picture above._
+
+It doesn't necessarily have to be rooms, but areas that make for good spawnpoints. These make the map more interesting than one in which all zombies just spawn inside the playing area, and there are next to no barricades. Because of this, many maps won't work so well, especially maps such as those from Counter-Strike that are designed to not have many camping corners.
+
+![](http://i.imgur.com/u3Ch9UN.jpg)
+
+_Maps such as those from CSS will not work well, simply because there are no good spawnpoint areas, or they are too far apart._
