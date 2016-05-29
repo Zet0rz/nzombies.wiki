@@ -7,6 +7,7 @@ This page contains a list of things you can apply to your weapons that will modi
 ### List of Modifiers
 - Wonder Weapon
 - Pack-a-Punch Function
+- Re-Pack-a-Punch Function & Text
 - Pack-a-Punch Name
 - Pack-a-Punch Replacement _(Planned)_
 - Max Ammo Function
@@ -25,7 +26,21 @@ function SWEP:OnPaP()
     -- Return true to prevent default behaviour
 end
 ```
-If true is returned, it will stop default Pack-a-Punch behaviour, such as modifying magazine size and applying attachments and materials _(Planned)_.
+If true is returned, it will stop default Pack-a-Punch behaviour, such as modifying magazine size and applying attachments and materials.
+
+### Re-Pack-a-Punch Function
+This function is run when the weapon is Pack-a-Punched after already being Pack-a-Punched. When this function exists on the weapon, it will be able to go through Pack-a-Punch multiple times for 2000 points. It is created like so:
+```lua
+function SWEP:OnRePaP()
+    -- Do stuff
+    -- Return true to prevent default behaviour
+end
+```
+If true is returned, it will stop default Pack-a-Punch behaviour, which for now is only rerolling attachments for CW2 and FAS2 weapons.
+
+You can also set custom text to appear in-game when looking at Pack-a-Punch with the weapon when it is already upgraded. That is done like so:
+`SWEP.NZRePaPText = "your text here"`
+It will automatically get "Press E to " and " for 2000 points." added to either side. The example above would result in `Press E to your text here for 2000 points.`
 
 ### Pack-a-Punch Name
 This allows you to modify the name that appears on the HUD when a weapon is Pack-a-Punched. It can be applied like so:
