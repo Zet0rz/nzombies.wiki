@@ -58,8 +58,6 @@
 
 [List Of Maps](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
 
-[In-Game Chat Commands](https://github.com/Zet0rz/nzombies/wiki/Chat-Commands)
-
 ### Dev & Debug
 
 [Conflicts & Incompatibilities](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
