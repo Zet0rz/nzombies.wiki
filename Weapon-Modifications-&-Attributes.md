@@ -5,7 +5,7 @@ This page contains a list of things you can apply to your weapons that will modi
 ***
 
 ### List of Modifiers
-- [Wonder Weapon](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#winder-weapon)
+- [Wonder Weapon](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#wonder-weapon)
 - [Pack-a-Punch Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-function)
 - [Re-Pack-a-Punch Function & Text](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#re-pack-a-punch-function)
 - [Pack-a-Punch Name](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-name)
