@@ -54,17 +54,26 @@ You need to put this at the end of your config file seperated by another semicol
 Now recompile and update your addon with the newly changed config file name. All you need after this is to paste in the block of data to your Workshop Page and edit it to fit your config. Here is the template you can copy:
 ```
 [quote]{Config Name} = {
-  "Description": "A short description of your config",
-  "Map ID": "Workshop ID of the map",
-  "Creator": "Your Name",
-"Pack Name": "Name of your config pack (if applicable)",
+  "Description": "[Description]",
+  "Map ID": "[Map ID]",
+  "Creator": "[Your Name]",
+"Pack Name": "[Name of pack]",
  "Used Packs": {
- "Used addons": "that addon's Workshop ID"
+ "[Addon]": "[Addon ID]",
+ "[Addon2]": "[Addon ID 2]",
+ "[Addon3]": "[Addon ID 3]"
   },
-"Note": "Optional short note under pack name."
+"Note": "[Optional Note]"
 }{end}[/quote]
 ```
 
+- Replace __Config Name__ with the name of the config this info belongs to _(Only the save name)_.
+- Replace __[Description]__ with a short description of your config's setting.
+- Replace __[Map ID]__ with the Workshop ID of the map _(will become link in-game)_.
+- Replace __[Your Name]__ with the name you wish to be listed under _Creator_.
+- Replace __[Name of pack]__ with the name you wish to link to your workshop page.
+- Replace __[AddonX]__ with the name of used addons or collections _(such as weapons)_, and __[Addon ID X]__ with the Workshop ID of that addon/collection. These will become links to the right. You can have as many as you want. The last one must __not__ have a comma at the end!
+- Replace __[Optional Note]__ with a note if you have one, otherwise completely remove the __"Note":__ part
 
 ### Done!
 
