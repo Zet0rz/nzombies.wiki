@@ -52,7 +52,7 @@ You need to put this at the end of your config file seperated by another semicol
 ![](http://i.imgur.com/xKPxXvn.png)
 
 Now recompile and update your addon with the newly changed config file name. All you need after this is to paste in the block of data to your Workshop Page and edit it to fit your config. Here is the template you can copy:
-´´´
+```
 [quote]{Config Name} = {
   "Description": "A short description of your config",
   "Map ID": "Workshop ID of the map",
@@ -63,7 +63,7 @@ Now recompile and update your addon with the newly changed config file name. All
   },
 "Note": "Optional short note under pack name."
 }{end}[/quote]
-´´´
+```
 
 
 ### Done!
