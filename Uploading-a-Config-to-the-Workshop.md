@@ -39,7 +39,7 @@ The navmesh may conflict with other addons' navmesh files if they also have one 
 This is the final required step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation) If the first option is confusing, [try this one here.](https://www.facepunch.com/showthread.php?t=1281679)
 
 ### 5) Adding Workshop ID
-_Optional_
+_(Optional)_
 
 ![](http://i.imgur.com/swwXdOX.png)
 
@@ -49,7 +49,21 @@ To get the above result on your workshop config, you will need to add your Works
 
 You need to put this at the end of your config file seperated by another semicolon:
 
+![](http://i.imgur.com/xKPxXvn.png)
 
+Now recompile and update your addon with the newly changed config file name. All you need after this is to paste in the block of data to your Workshop Page and edit it to fit your config. Here is the template you can copy:
+´´´
+[quote]{Config Name} = {
+  "Description": "A short description of your config",
+  "Map ID": "Workshop ID of the map",
+  "Creator": "Your Name",
+"Pack Name": "Name of your config pack (if applicable)",
+ "Used Packs": {
+ "Used addons": "that addon's Workshop ID"
+  },
+"Note": "Optional short note under pack name."
+}{end}[/quote]
+´´´
 
 
 ### Done!
