@@ -44,8 +44,12 @@ _Optional_
 ![](http://i.imgur.com/swwXdOX.png)
 
 To get the above result on your workshop config, you will need to add your Workshop ID to the config .lua file. The interface loads the data off of your Workshop Page by using a special box of data you can add. To do this, you must first have uploaded your config to the workshop. Then get the ID of your workshop item:
+
 ![](http://i.imgur.com/2UR8NOn.png)
+
 You need to put this at the end of your config file seperated by another semicolon:
+
+
 
 
 ### Done!
