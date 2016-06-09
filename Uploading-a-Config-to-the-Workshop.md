@@ -36,7 +36,17 @@ The navmesh may conflict with other addons' navmesh files if they also have one 
 
 ### 4) Uploading
 
-This is the final step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation) If the first option is confusing, [try this one here.](https://www.facepunch.com/showthread.php?t=1281679)
+This is the final required step. After fully packing your config file, your .nav file if you need it, and editing the addon.json/addon.txt to what you want, you now just have to compile the .gma and upload it to the workshop! [See this official guide on how to create addons for The Workshop.](https://wiki.garrysmod.com/page/Workshop_Addon_Creation) If the first option is confusing, [try this one here.](https://www.facepunch.com/showthread.php?t=1281679)
+
+### 5) Adding Workshop ID
+_Optional_
+
+![](http://i.imgur.com/swwXdOX.png)
+
+To get the above result on your workshop config, you will need to add your Workshop ID to the config .lua file. The interface loads the data off of your Workshop Page by using a special box of data you can add. To do this, you must first have uploaded your config to the workshop. Then get the ID of your workshop item:
+![](http://i.imgur.com/2UR8NOn.png)
+You need to put this at the end of your config file seperated by another semicolon:
+
 
 ### Done!
 
