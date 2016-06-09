@@ -75,6 +75,8 @@ Now recompile and update your addon with the newly changed config file name. All
 - Replace __[AddonX]__ with the name of used addons or collections _(such as weapons)_, and __[Addon ID X]__ with the Workshop ID of that addon/collection. These will become links to the right. You can have as many as you want. The last one must __not__ have a comma at the end!
 - Replace __[Optional Note]__ with a note if you have one, otherwise completely remove the __"Note":__ part
 
+You can find the official configs' data on the [Content Pack's Workshop Page](http://steamcommunity.com/sharedfiles/filedetails/?id=675138912) which can be used as examples. 
+
 ### Done!
 
 If you've done it correctly, your addon should now be on The Workshop, and you can add more pictures and a description to it if you want. If done correctly, the map should also appear in-game in your Load Config interface with the label _"Workshop"_ under the map status.
