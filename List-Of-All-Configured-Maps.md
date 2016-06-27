@@ -17,5 +17,14 @@ _Todo: Add links to maps listed_
 * zs_dl_powercliff - Workshop
 * zs_infected_facility_redone - Workshop
 * zs_sludge - Workshop
+* Project Odin (nZombies - zs_ravine) - http://steamcommunity.com/sharedfiles/filedetails/?id=705973013
+* Nervenheilanstalt (nZombies - de_mentalhospital) - http://steamcommunity.com/sharedfiles/filedetails/?id=696386685
+* Nightmare (nZombies - ttt_nightmarechurch) - http://steamcommunity.com/sharedfiles/filedetails/?id=697045154
+* Totraum (nZombies - ttt_onesmallshamble) - http://steamcommunity.com/sharedfiles/filedetails/?id=698002190
+* nz_Verruckt Map (Classic) (nzombies) - http://steamcommunity.com/sharedfiles/filedetails/?id=694388045
+* nz_ttt_Tarnish (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=698963799
+* nz_Steam Lab (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=711807423
+* nz_Virus Facility202 (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=695703956
+* nz_ttt_winter_v4 (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=693775331
 
 -WIP- (Maps/Configs will be added over time)
