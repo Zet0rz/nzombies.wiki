@@ -26,5 +26,6 @@ _Todo: Add links to maps listed_
 * nz_Steam Lab (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=711807423
 * nz_Virus Facility202 (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=695703956
 * nz_ttt_winter_v4 (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=693775331
+* One Room Challenge: An Nzombies Map Config - http://steamcommunity.com/sharedfiles/filedetails/?id=702176627
 
 -WIP- (Maps/Configs will be added over time)
