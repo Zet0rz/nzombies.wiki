@@ -16,7 +16,10 @@ This page contains a list of things you can apply to your weapons that will modi
 
 ### Wonder Weapon
 Marking a weapon as a Wonder Weapon makes it not appear in the box if a player is already carrying it, or another box has it after being bought. This will essentially, as long as cheats or scripts aren't used, make it so that there can only ever be one in the map at a time. It is applied like so:
-`SWEP.NZWonderWeapon = true`
+
+```lua
+SWEP.NZWonderWeapon = true
+```
 
 ### Pack-a-Punch Function
 This function is run when the weapon is Pack-a-Punched. When this function exists on the weapon, it will be run once the weapon is Pack-a-Punched. It is created like so:
@@ -39,14 +42,18 @@ end
 If true is returned, it will stop default Pack-a-Punch behaviour, which for now is only rerolling attachments for CW2 and FAS2 weapons.
 
 You can also set custom text to appear in-game when looking at Pack-a-Punch with the weapon when it is already upgraded. That is done like so:
-`SWEP.NZRePaPText = "your text here"`
+```lua
+SWEP.NZRePaPText = "your text here"
+```
 It will automatically get "Press E to " and " for 2000 points." added to either side. The example above would result in `Press E to your text here for 2000 points.`
 
 ### Pack-a-Punch Name
 This allows you to modify the name that appears on the HUD when a weapon is Pack-a-Punched. It can be applied like so:
-`SWEP.NZPaPName = "Some Name"` _(Planned)_
+```lua
+SWEP.NZPaPName = "Some Name"
+```
 
-Currently, the above way is planned to be the main, but as of now, they can be added via the external function:
+The above way is the better way to do it, but it is also possible to apply to weapons without modifying their code by running this external function anywhere:
 
 `AddPackAPunchName(class, papname)`
 
@@ -57,7 +64,9 @@ _This is a planned feature and will not work yet._
 
 Setting this will allow you to set which weapon this one will be replaced with when Pack-a-Punched. When Pack-a-Punch is applied to the weapon, rather than modifying its magazine and attachments, it will completely replace it with another weapon set by this class. It will also blacklist the weapon set, making it unable to be gotten from the Random Box by default _(Will not remove from Random Box list if already added)_. If the weapon is invalid, it will do default behaviour.  It is set like so:
 
-`SWEP.NZPaPReplacement = "weapon_class"`
+```lua
+SWEP.NZPaPReplacement = "weapon_class"
+```
 
 ### Max Ammo Function
 This function is run when max ammo is applied to the weapon. Max ammo gets applied to a weapon in the case of a Max Ammo drop, buying ammo off a wall, or getting the weapon from the box or from Pack-a-Punch. If this function exists, normal behaviour will not be run on the weapon. Creating this function works like so:
