@@ -7,6 +7,7 @@ Some addons may block critical hooks that are used by this gamemode. Hooks are f
 Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain other entities.
 | Black Ops Teaser Weapon Pack | N/A | Prevents switching weapons.
 | Enhanced Stealth Mod | hlPickupItem | Prevents HUD from showing.
+| Manual Weapon Pickup | N/A | Prevents starting weapons and creative tools.
 
 
 ### Finding conflicts
