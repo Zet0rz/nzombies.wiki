@@ -12,7 +12,7 @@ _Todo: Add links to maps listed_
 **Maps/Map Configs that can be found via Workshop**
 * de_cherno - Workshop
 * gm_scrapmetal - Workshop
-* mu_future_apt - Workshop
+* mu_future_apt - http://steamcommunity.com/sharedfiles/filedetails/?id=728581793
 * zs_abandoned_factory - _http://steamcommunity.com/sharedfiles/filedetails/?id=304619247_
 * zs_dl_powercliff - Workshop
 * zs_infected_facility_redone - Workshop
