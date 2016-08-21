@@ -22,6 +22,7 @@ _Todo: Add links to maps listed_
 * Nightmare (nZombies - ttt_nightmarechurch) - http://steamcommunity.com/sharedfiles/filedetails/?id=697045154
 * Totraum (nZombies - ttt_onesmallshamble) - http://steamcommunity.com/sharedfiles/filedetails/?id=698002190
 * Wasted (nZombies - zs_filth) - http://steamcommunity.com/sharedfiles/filedetails/?id=729256080
+* Aftermath (nZombies - de_cherno) - http://steamcommunity.com/sharedfiles/filedetails/?id=749157180
 * nz_Verruckt Map (Classic) (nzombies) - http://steamcommunity.com/sharedfiles/filedetails/?id=694388045
 * nz_ttt_Tarnish (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=698963799
 * nz_Steam Lab (nzombies) Map - http://steamcommunity.com/sharedfiles/filedetails/?id=711807423
@@ -34,5 +35,6 @@ _Todo: Add links to maps listed_
 * Nostalgia v1.7 (Nzombies - ttt_residentevil2se) Fixed - http://steamcommunity.com/sharedfiles/filedetails/?id=739839581
 * Reconstruction (NZombies - ttt_stone_v2) - http://steamcommunity.com/sharedfiles/filedetails/?id=741124513
 * Fake Town ( NZombies - ttt_nuketown ) - http://steamcommunity.com/sharedfiles/filedetails/?id=746795057
+* Citadel (NZombies - gm_citadel_v1) - http://steamcommunity.com/sharedfiles/filedetails/?id=748801618
 
 -WIP- (Maps/Configs will be added over time)
