@@ -12,6 +12,7 @@ To get a config working, you will need to place Player Spawnpoints, Zombie Spawn
 - Q (When holding Toolgun): Opens Tool Menu
 - C: Opens Context Menu (Like Sandbox)
 - Z: Undoes last entity you spawned
+- V: Toggles Noclip
 
 ### Commands
 Commands are very useful in creative mode. Commands are used by putting them in chat. All creative mode commands are listed below.
