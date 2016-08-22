@@ -24,7 +24,7 @@ This only applies if your config file is not already a .lua file. nZombies saves
 
 ![](http://i.imgur.com/Ehc795x.png)
 
-Don't worry about the file type, the gamemode can read these just as well. In fact all official configs shipped with the gamemode are in .lua format. If you don't see the file extension, [see this guide on how to turn them on.](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html) ((For Mac OSX)[https://support.apple.com/kb/ph19072])
+Don't worry about the file type, the gamemode can read these just as well. In fact all official configs shipped with the gamemode are in .lua format. If you don't see the file extension, [see this guide on how to turn them on](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html), (or this for Mac OSX)[https://support.apple.com/kb/ph19072].
 
 ### 3) Adding your Navmesh file (if applicable)
 
