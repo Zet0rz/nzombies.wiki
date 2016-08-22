@@ -1,24 +1,19 @@
 # As the Title Suggests
 To be kept in alphabetical order, all known maps that have config files on gamemode launch (either on workshop or included with the gamemode).
 
-_Todo: Add links to maps listed_
+_If you wish to add your own map to the list, please use this template line:_
+* [Name (map_name)](link)
 
 **Included Map Configs**
 * dod_u471_b2 - _In the works_
-* ttt_casino_b2 - _In the works_
+* ttt_casino_b2 - _Included, work in progress_
 * ttt_kosovos - _Included, work in progress_
 * ttt_rooftops_2016_v1 - _In the works_
 
 **Maps/Map Configs that can be found via Workshop**
-* de_cherno - Workshop
-* gm_scrapmetal - Workshop
-* zs_abandoned_factory - _http://steamcommunity.com/sharedfiles/filedetails/?id=304619247_
-* zs_dl_powercliff - Workshop
-* zs_infected_facility_redone - Workshop
-* zs_sludge - Workshop
-* mu_future_apt - http://steamcommunity.com/sharedfiles/filedetails/?id=728581793
-* Project Odin (nZombies - zs_ravine) - http://steamcommunity.com/sharedfiles/filedetails/?id=705973013
-* Nervenheilanstalt (nZombies - de_mentalhospital) - http://steamcommunity.com/sharedfiles/filedetails/?id=696386685
+* [mu_future_apt](http://steamcommunity.com/sharedfiles/filedetails/?id=728581793)
+* [Project Odin (zs_ravine)](http://steamcommunity.com/sharedfiles/filedetails/?id=705973013)
+* [Nervenheilanstalt(de_mentalhospital)](http://steamcommunity.com/sharedfiles/filedetails/?id=696386685)
 * Nightmare (nZombies - ttt_nightmarechurch) - http://steamcommunity.com/sharedfiles/filedetails/?id=697045154
 * Totraum (nZombies - ttt_onesmallshamble) - http://steamcommunity.com/sharedfiles/filedetails/?id=698002190
 * Wasted (nZombies - zs_filth) - http://steamcommunity.com/sharedfiles/filedetails/?id=729256080
