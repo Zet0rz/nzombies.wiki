@@ -69,3 +69,5 @@
 [Scripting Custom Bosses](https://github.com/Zet0rz/nzombies/wiki/Custom-Bosses)
 
 [Scripting Custom Zombies](https://github.com/Zet0rz/nzombies/wiki/Custom-Zombies)
+
+[Available Hooks](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks)
