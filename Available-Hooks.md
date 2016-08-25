@@ -1,1 +1,1 @@
-Here you can find a list of the gamemode's hooks, the even that triggers them, and any arguments they may pass.
+Here you can find a list of the gamemode's hooks, the event that triggers them, and any arguments they may pass.
