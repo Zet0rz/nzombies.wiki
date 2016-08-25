@@ -1,0 +1,1 @@
+Here you can find a list of hooks called, when they're called, and any arguments they may pass.
