@@ -11,7 +11,8 @@ This page contains a list of hooks that is run from nZombies. They are run in ad
 ***
 
 ### Categories
-- [Round](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks/_edit#round)
+- [Round](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks#round)
+- [Doors](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks#doors)
 
 ***
 
