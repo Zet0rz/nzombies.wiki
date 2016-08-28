@@ -22,7 +22,7 @@ This page contains a list of hooks that is run from nZombies. They are run in ad
 
 - ![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) **OnRoundWaiting**
 
-Called when the round enters _Waiting State_. This is the base state where no game is currently going on, and players need to load a config and ready up to begin.
+Called when the round enters _Waiting State_. This is the base state where no game is currently going on, and players need to load a config and ready up to begin. _Note: Not called when exiting Creative Mode._ For any time the round should change to ROUND_WAITING state, see _OnRoundChangeState_.
 
 ***
 
