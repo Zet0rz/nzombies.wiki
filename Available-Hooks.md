@@ -56,6 +56,18 @@ Called when all players have died and the game has ended. For when a round has e
 
 ***
 
+- ![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) **OnRoundCreative**
+
+Called when the game enters Creative Mode. Not called when exited Creative Mode, for that see _OnRoundChangeState_.
+
+***
+
+- ![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) **OnRoundChangeState** ([number](http://wiki.garrysmod.com/page/Category:number) newstate, [number](http://wiki.garrysmod.com/page/Category:number) oldstate)
+
+Called whenever the round changes state. States are ROUND_WAITING, ROUND_INIT, ROUND_PROG, ROUND_GO, ROUND_CREATE.
+
+***
+
 ### Doors
 
 ***
