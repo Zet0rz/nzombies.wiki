@@ -11,6 +11,7 @@ _If you wish to add your own map to the list, please use this template line:_
 * ttt_rooftops_2016_v1 - _In the works_
 
 **Maps/Map Configs that can be found via Workshop**
+* [The StratoCorp Incident (de_stratocorp)](http://steamcommunity.com/sharedfiles/filedetails/?id=756153328)
 * [Logan's Apartment (mu_future_apt)](http://steamcommunity.com/sharedfiles/filedetails/?id=728581793)
 * [Project Odin (zs_ravine)](http://steamcommunity.com/sharedfiles/filedetails/?id=705973013)
 * [Nervenheilanstalt(de_mentalhospital)](http://steamcommunity.com/sharedfiles/filedetails/?id=696386685)
