@@ -71,3 +71,5 @@
 [Scripting Custom Zombies](https://github.com/Zet0rz/nzombies/wiki/Custom-Zombies)
 
 [Available Hooks](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks)
+
+[Entities and Functions](https://github.com/Zet0rz/nzombies/wiki/Entities-and-Functions)
