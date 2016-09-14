@@ -25,5 +25,6 @@ PlayerUse | Related to pressing E on stuff.
 FindUseEntity | Which entity is being triggered with E.
 CreateMove | Related to movement (Panzerclaw grab, downed movement block).
 HUDPaint | HUD Elements
+EntityTakeDamage | Handling Zombie damage, including points and damage scaling.
 
 After finding a hook you may think could be the cause, try to figure out which addon might have named their hooks like this, disable it, and retry the gamemode. If you found a culprit, add it to this list so we can keep track of incompatibilities. Be sure to put which addon it is from, what the hook is called, and what it prevents from working.
