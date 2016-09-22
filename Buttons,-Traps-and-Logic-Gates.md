@@ -16,4 +16,4 @@ It is an entity that can be activated by using it (Pressing E on it).
 |**(Planned)**OneRound|Bool  |If set to true the object will remain active until the current round ends (default:???)      |
 |Cooldown             |Float |How long the object should be disabled after deactivation, if set to a negative number it will remain disabled forever (Default: 30)|
 |Cost                 |Int   |How much points the activation will cost (Default: 0)                                        |
-![Example Button](http://i.imgur.com/SMmw3CK.jpg)
+![Example Button](http://i.imgur.com/tHBPWTq.png)
