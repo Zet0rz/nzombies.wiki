@@ -64,4 +64,4 @@ AND-Buttons are buttons that require multiple other buttons(or activatables) to 
 ### Chaining Buttons
 ![Button Example 2](http://i.imgur.com/7dd4ALB.png)
 ### 2 Buttons connected to an AND-Button and a trap
-![Button Example 3](http://i.imgur.com/3F5fCwy.png)
+![Button Example 3](http://i.imgur.com/mrllDEP.png)
