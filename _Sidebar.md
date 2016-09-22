@@ -54,6 +54,8 @@
 
 [Spawn Test Zombie](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
 
+[Traps & Buttons](https://github.com/Zet0rz/nzombies/wiki/Traps,-Buttons-and-Logic-Gates)
+
 ### Other
 
 [List Of Maps](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
