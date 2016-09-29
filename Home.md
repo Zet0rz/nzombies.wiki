@@ -1,4 +1,4 @@
-Welcome to the nZombies wiki! Here you will find help on all tools available in Creative Mode, tips and tricks on good map practices, and how to upload and share your configs with the world. Use the sidebar on the right to navigate.
+Welcome to the nZombies Wiki! Here you will find help on all tools available in Creative Mode, tips and tricks on good map practices, and how to upload and share your configs with the world. Use the sidebar on the right to navigate.
 
 If you want to learn about mapping and how to use Creative Mode, use the Map Creation Process on the top of the sidebar.
 
