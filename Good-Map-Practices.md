@@ -5,6 +5,7 @@ On this page you will find various tips and tricks on how to improve or achieve 
 Here's a list of things you can find on this page:
 - __Double Door Method:__ Locking rooms rather than doors
 - __Zombie Shortcuts:__ Making shortcuts for Zombies to travel through
+- __Suggested Prices:__ The recommended price values for guns and doors
 
 ## The Double Door Method
 
@@ -25,3 +26,14 @@ In many maps, some areas are overpowered and allow players to easily just loop t
 ![](http://i.imgur.com/07ktsZX.jpg)
 
 Using a combination of a Barricade with __no planks__, but __with jump animations__, an Invisible Wall, and a prop to give some visual indication in-game, you can achieve a shortcut that only Zombies can pass through. The Invisible Wall will block any player from jumping over the prop. The Barricade will, since it has no planks, instantly trigger the climb animations on the Zombies passing it, and will also nocollide them for the duration, making them walk through the invisible wall. The prop isn't needed, but without it, players will think they can just run through and zombies will also awkwardly climb in mid-air.
+
+## Suggested Prices
+
+For the best balance and gameplay experience, wall buys and doors should not have too cheap or too expensive prices. If they are too cheap, the map can become too easy. If they are too expensive, it can make the map very hard to progress through. Here are some suggested values of wall buys and doors:
+
+- __500:__ First door, pistols, semi-automatic & weak rifles, weak snipers
+- __750:__ First/Early doors, stronger pistols, stronger snipers
+- __1000:__ Mid-game doors, SMGs
+- __1250:__ Late-game doors, weak automatic rifles, strong SMGs
+- __1500:__ Special/Very big roosm, medium automatic rifles
+- __2000:__ Very strong guns
