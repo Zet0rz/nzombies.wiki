@@ -11,6 +11,7 @@ This page contains a list of things you can apply to your weapons that will modi
 - [Pack-a-Punch Name](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-name)
 - [Pack-a-Punch Replacement](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-replacement) _(Planned)_
 - [Max Ammo Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#max-ammo-function)
+- [More Weapon Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#more-weapon-attributes)
 
 ***
 
@@ -78,3 +79,15 @@ end
 ```
 
 Remember that normal behaviour will not be run if this function exists. That means you should refund all the ammo here as well, even if your function just does something that is supposed to be on top of ammo supply.
+
+### More Weapon Attributes
+```lua
+SWEP.NZPreventBox = true/false
+```
+
+Prevents this weapon from being added to the random box list
+
+```lua
+SWEP.NZTotalBlacklist = true/false
+```
+Prevents this weapon from showing up by any means, including being a valid wall buy and being in the box. It will only be spawnable via code with this to true.
