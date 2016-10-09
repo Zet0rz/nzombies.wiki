@@ -27,3 +27,15 @@ http://i.imgur.com/UKtD4oH.jpg
 http://i.imgur.com/kn1L1Dg.jpg
 
 http://i.imgur.com/q9EKlR8.jpg
+
+Ice Temple:
+
+[Cave View](http://i.imgur.com/g2Vv7R8.jpg)
+
+[Hill view](http://i.imgur.com/TDawa3X.jpg)
+
+[Grave Barricade](http://i.imgur.com/HseGQ4q.jpg)
+
+[Back Barricade](http://i.imgur.com/lJAM6pd.jpg)
+
+[Temple Barricade](http://i.imgur.com/RQ2qwQY.jpg)
