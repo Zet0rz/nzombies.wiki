@@ -39,3 +39,13 @@ Ice Temple:
 [Back Barricade](http://i.imgur.com/lJAM6pd.jpg)
 
 [Temple Barricade](http://i.imgur.com/RQ2qwQY.jpg)
+
+[Snowy Outdoor](http://i.imgur.com/A0wHK7Z.jpg)
+
+[Temple Entrance](http://i.imgur.com/0AmLNMV.jpg)
+
+[Hole in wall](http://i.imgur.com/DEyCARH.jpg)
+
+[Hole in roof](http://i.imgur.com/Y3eX2tX.jpg)
+
+[Staircase](http://i.imgur.com/xvBgrTf.jpg)
