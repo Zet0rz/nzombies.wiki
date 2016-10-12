@@ -28,7 +28,7 @@ http://i.imgur.com/kn1L1Dg.jpg
 
 http://i.imgur.com/q9EKlR8.jpg
 
-Ice Temple:
+###Ice Temple:
 
 [Cave View](http://i.imgur.com/g2Vv7R8.jpg)
 
@@ -49,3 +49,13 @@ Ice Temple:
 [Hole in roof](http://i.imgur.com/Y3eX2tX.jpg)
 
 [Staircase](http://i.imgur.com/xvBgrTf.jpg)
+
+[Basement](http://i.imgur.com/TIRn8Tw.jpg)
+
+[Slide](http://i.imgur.com/4fEsN1p.jpg)
+
+### Lower Caverns
+
+[Slide End](http://i.imgur.com/7s665xj.jpg)
+
+[North-West Corner Layout](http://i.imgur.com/6QoQb8M.jpg)
