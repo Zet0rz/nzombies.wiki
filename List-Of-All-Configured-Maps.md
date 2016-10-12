@@ -17,7 +17,7 @@ _If you wish to add your own map to the list, please use this template line:_
 * [Nervenheilanstalt(de_mentalhospital)](http://steamcommunity.com/sharedfiles/filedetails/?id=696386685)
 * [Nightmare (ttt_nightmarechurch)](http://steamcommunity.com/sharedfiles/filedetails/?id=697045154)
 * [Totraum (ttt_onesmallshamble)](http://steamcommunity.com/sharedfiles/filedetails/?id=698002190)
-* [Wasted (zs_filth)](http://steamcommunity.com/sharedfiles/filedetails/?id=729256080)
+* [Wasted (zs_filth)](http://steamcommunity.com/sharedfiles/filedetails/?id=750192032)
 * [Aftermath (de_cherno)](http://steamcommunity.com/sharedfiles/filedetails/?id=749157180)
 * [Verruckt (nz_verruckt)](http://steamcommunity.com/sharedfiles/filedetails/?id=694388045)
 * [nz_ttt_Tarnish (ttt_tarnish)](http://steamcommunity.com/sharedfiles/filedetails/?id=698963799)
