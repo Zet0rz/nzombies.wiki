@@ -58,4 +58,12 @@ http://i.imgur.com/q9EKlR8.jpg
 
 [Slide End](http://i.imgur.com/7s665xj.jpg)
 
-[North-West Corner Layout](http://i.imgur.com/6QoQb8M.jpg)
+[North-West Corner Layout](http://i.imgur.com/6QoQb8M.jpg) (Scrapped)
+
+[South-West Corner Storage](http://i.imgur.com/amrtH7E.jpg)
+
+[Storage 2](http://i.imgur.com/sitiiB8.jpg)
+
+### Power Room
+
+[Early Generators](http://i.imgur.com/HcArZip.jpg)
