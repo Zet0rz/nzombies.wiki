@@ -60,6 +60,14 @@ http://i.imgur.com/q9EKlR8.jpg
 
 [North-West Corner Layout](http://i.imgur.com/6QoQb8M.jpg) (Scrapped)
 
+[Ice Caverns Tunnel](http://i.imgur.com/fDbm0Jg.jpg)
+
+[Ice Caverns Receive](http://i.imgur.com/mdfNkO8.jpg)
+
+[Ice Caverns Mini-Slide Drop](http://i.imgur.com/9besL8z.jpg)
+
+[Ice Caverns Iced Underpass](http://i.imgur.com/t9BJl90.jpg)
+
 [South-West Corner Storage](http://i.imgur.com/amrtH7E.jpg)
 
 [Storage 2](http://i.imgur.com/sitiiB8.jpg)
