@@ -75,3 +75,5 @@ http://i.imgur.com/q9EKlR8.jpg
 ### Power Room
 
 [Early Generators](http://i.imgur.com/HcArZip.jpg)
+
+[Pyramid](http://i.imgur.com/aoASU9X.jpg)
