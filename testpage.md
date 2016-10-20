@@ -78,6 +78,8 @@ http://i.imgur.com/q9EKlR8.jpg
 
 [Pyramid](http://i.imgur.com/aoASU9X.jpg)
 
+[Pyramid Backside](http://i.imgur.com/dwOflyz.jpg)
+
 ### Desert Temple
 
 [Outside Layout](http://i.imgur.com/EWqQVem.png)
