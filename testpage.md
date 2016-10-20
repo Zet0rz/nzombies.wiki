@@ -77,3 +77,7 @@ http://i.imgur.com/q9EKlR8.jpg
 [Early Generators](http://i.imgur.com/HcArZip.jpg)
 
 [Pyramid](http://i.imgur.com/aoASU9X.jpg)
+
+### Desert Temple
+
+[Outside Layout](http://i.imgur.com/EWqQVem.png)
