@@ -83,3 +83,11 @@ http://i.imgur.com/q9EKlR8.jpg
 ### Desert Temple
 
 [Outside Layout](http://i.imgur.com/EWqQVem.png)
+
+[This isn't supposed to be there?](http://i.imgur.com/ueALHz6.jpg)
+
+[Slide Drop](http://i.imgur.com/reODvr9.jpg)
+
+[Just down the drop](http://i.imgur.com/QXERaye.jpg)
+
+[The slide texture](http://i.imgur.com/PVC5HdM.gifv)
