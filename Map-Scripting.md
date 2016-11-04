@@ -89,3 +89,4 @@ You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script
 ***
 
 ### [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
+### [Reference/Copy-paste Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
