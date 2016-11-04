@@ -12,8 +12,8 @@ A map script can be used to make easter eggs, modify how the game is ran, edit m
 
 - [Setting Up](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#setting-up)
 - [Hooks, functions, and variables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#hooks-functions-variables)
-- [Tips and Tricks]()
-- [Advanced Map Scripting]()
+- [Tips and Tricks](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#tips-and-tricks)
+- [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
 - [Reference/Copy-paste snippets]()
 
 ***
@@ -70,3 +70,22 @@ There are some specific fields on the map script table that will behave in a spe
 
 These functions run the moment the script is loaded and unloaded respectively. The **ScriptLoad** function isn't recommended to be used for spawning entities, as they will just be cleaned up when the game cleans up the map, however **ScriptUnload** is really useful for cleaning up entities, hooks, or timers etc. that might be left over. Make sure your script properly cleans up after itself!
 
+***
+
+### Tips and Tricks
+
+- __Map Scripts should always clean up after themselves.__
+
+Hooks (hook.Add's), timers, global functions, and changes to global variables _will_ persist after the script is unloaded. Make sure to clean these up in the ScriptUnload function! This includes changes made to global variables, such as nZombies gamemode data.
+
+- __Map Scripts provide full Lua freedom__
+
+This means that you can script anything you want into it, even an entire gamemode. However it also means that you will get the ability to kick, ban, use HTTP, and other potentially malicious utilities. Make sure to make your code easy to read and provide an accurate description in the Map Script Description in the [Map Settings Tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)!
+
+- __Utilize the various nZombies map script features__
+
+You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script_soulcatchers, create items players can find and pick up, or even add buildables such as the shield! See [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced) for guides on how to do these things, or [Reference/Copy-paste Snippets]() for quick reference and templates.
+
+***
+
+### [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
