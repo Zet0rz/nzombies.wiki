@@ -76,9 +76,7 @@ A buildable is defined by a table which contains a model, a position relative to
 	usefunc = function(table, ply) -- When it's completed and a player presses E (optional)
 		
 	end,
-	text = function() -- Text to display when player is looking (after finished) (optional)
-	
-	end
+	text = "string" -- Text to display when player is looking (after finished) (optional)
 }
 ```
 It creates a prop by the model defined in the _model_ field, but sets all submaterials to invisible. Then, as a part from the _parts_ subtable is added, the submaterials of the IDs listed in that table gets reset to become visible again. This means you "build" the prop texture-by-texture.
