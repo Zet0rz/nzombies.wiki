@@ -6,11 +6,11 @@ _For guides on how these utilities work, see [Advanced Map Scripting](https://gi
 
 # Table of Contents
 
-- [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#item-carry-system)
- - [Items](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#items)
- - [Player](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#player)
- - [Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#items)
-- [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)
+- [Item Carry System](#item-carry-system)
+ - [Items](#items)
+ - [Player](#player)
+ - [Snippets](#items)
+- [Buildables](#buildables)
  - [Snippets]()
 - [nzEE.Major](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
  - [Snippets]()
@@ -28,13 +28,14 @@ _See [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-A
 ## Items
 
 ***
-
+#### Create Category
 ```Lua
 item = nzItemCarry:CreateCategory("id")
 ```
 Creates an item object with this ID and returns the object. Overwrites any previous item with this ID.
 
 ***
+#### Set Text
 ```Lua
 item:SetText("String")
 ```
@@ -43,6 +44,7 @@ Sets the text to display when players look at entities registered to this item.
 _Defaults to "Press E to pick up."_
 
 ***
+#### Set Has Text
 ```Lua
 item:SetHasText("String")
 ```
@@ -51,6 +53,7 @@ Sets the text to display when players look at entities registered to this item a
 _Defaults to "You already have this."_
 
 ***
+#### Set Model
 ```Lua
 item:SetModel("models/path/model.mdl")
 ```
@@ -59,6 +62,7 @@ __Optional.__ Sets the model to display on the HUD when an item of this ID is be
 _Either Model or Icon has to be set for the item to be visible on the HUD!_
 
 ***
+#### Set Icon
 ```Lua
 item:SetIcon("materials/path/icon.png")
 ```
@@ -67,66 +71,77 @@ __Optional.__ Sets the model to display on the HUD when an item of this ID is be
 _Either Model or Icon has to be set for the item to be visible on the HUD!_
 
 ***
+#### Set Shared
 ```Lua
 item:SetShared(true/false)
 ```
 If set to true, when any player picks up this item, all players get it in their inventory, and when used will remove from all player's inventories.
 
 ***
+#### Set Drop On Downed
 ```Lua
 item:SetDropOnDowned(true/false)
 ```
-If set to true, will call Drop Function _(Set in [ItemCarry/SetDropFunction]())_ when the carrying player goes down.
+If set to true, will call Drop Function _(Set in [ItemCarry/SetDropFunction](#set-drop-function))_ when the carrying player goes down.
 
 ***
+#### Set Show Notification
 ```Lua
 item:SetShowNotification( true/false )
 ```
 Sets whether the item will show a global notification to all players when any player picks it up. Shared items will not display avatar of the player who picked it up, but non-shared will.
 
 ***
+#### Set Drop Function
 ```Lua
 item:SetDropFunction( function( player ) )
 ```
-Sets the function to call when the player goes down and Drop On Downed is set to true. This is where you want to re-create the prop/model and re-register it to the object. Remember to remove the item from the player's inventory with [ItemCarry/player/RemoveCarryItem]().
+Sets the function to call when the player goes down and Drop On Downed is set to true. This is where you want to re-create the prop/model and re-register it to the object. Remember to remove the item from the player's inventory with [ItemCarry/player/RemoveCarryItem](#remove-carry-item).
 
 ***
+#### Set Reset Function
 ```Lua
 item:SetResetFunction( function() )
 ```
 Sets the function to call when calling `item:Reset()` or when a player carrying the item disconnects with Drop On Downed set to false. This is where you want to create the initial models that can be picked up. You will want to call `item:Reset()` when the game begins in your script, as this function should be responsible for initializing and resetting.
 
 ***
+#### Set Condition
 ```Lua
 item:SetCondition( function( player ) )
 ```
 Sets the function to determine whether the player can pick up items registered to this object. Should return __true__ to allow, __false__ to not.
 
 ***
+#### Set Pickup Function
 ```Lua
 item:SetPickupFunction( function( player, entity ) )
 ```
-Sets the function to call when a player picks up an entity registered to this item object. The entity picked up is `entity`. If you overwrite this, remember to give the player the item with [ItemCarry/player/GiveCarryItem]() and remove the entity.
+Sets the function to call when a player picks up an entity registered to this item object. The entity picked up is `entity`. If you overwrite this, remember to give the player the item with [ItemCarry/player/GiveCarryItem](#give-carry-item) and remove the entity.
 
 ***
+#### Update
 ```Lua
 item:Update()
 ```
 Networks all changes made to the object that the client needs to know. This includes _Text, HasText, Icon, Model._ You will want to call this after setting all the values as they are not networked by themselves.
 
 ***
+#### Reset
 ```Lua
 item:Reset()
 ```
 Runs the Reset function.
 
 ***
+#### RegisterEntity
 ```Lua
 item:RegisterEntity( entity )
 ```
 Registers an entity to this item object. When registered, this item will display text when looked at, and will run Condition and PickupFunction when interacted with. You will want to run this on all models/props that you want to be able to pick up in this item's category.
 
 ***
+#### Get Entities
 ```Lua
 table = item:GetEntities()
 ```
@@ -135,24 +150,28 @@ Returns a table of all entities registered to this item object.
 ***
 ## Player
 ***
+#### Give Carry Item
 ```Lua
 player:GiveCarryItem("id")
 ```
 Gives a player this item into their inventory.
 
 ***
+#### Remove Carry Item
 ```Lua
 player:RemoveCarryItem("id")
 ```
 Removes an item from this player's inventory.
 
 ***
+#### Has Carry Item
 ```Lua
 player:HasCarryItem("id")
 ```
 Returns __true__ if the player is carrying this item, __false__ otherwise.
 
 ***
+#### Get Carry Items
 ```Lua
 table = player:GetCarryItems()
 ```
