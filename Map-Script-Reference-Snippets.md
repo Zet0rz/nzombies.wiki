@@ -96,28 +96,28 @@ Sets whether the item will show a global notification to all players when any pl
 ***
 #### Set Drop Function
 ```Lua
-item:SetDropFunction( function( player ) )
+item:SetDropFunction( function( self, player ) )
 ```
 Sets the function to call when the player goes down and Drop On Downed is set to true. This is where you want to re-create the prop/model and re-register it to the object. Remember to remove the item from the player's inventory with [ItemCarry/player/RemoveCarryItem](#remove-carry-item).
 
 ***
 #### Set Reset Function
 ```Lua
-item:SetResetFunction( function() )
+item:SetResetFunction( function(self) )
 ```
 Sets the function to call when calling `item:Reset()` or when a player carrying the item disconnects with Drop On Downed set to false. This is where you want to create the initial models that can be picked up. You will want to call `item:Reset()` when the game begins in your script, as this function should be responsible for initializing and resetting.
 
 ***
 #### Set Condition
 ```Lua
-item:SetCondition( function( player ) )
+item:SetCondition( function( self, player ) )
 ```
 Sets the function to determine whether the player can pick up items registered to this object. Should return __true__ to allow, __false__ to not.
 
 ***
 #### Set Pickup Function
 ```Lua
-item:SetPickupFunction( function( player, entity ) )
+item:SetPickupFunction( function( self, player, entity ) )
 ```
 Sets the function to call when a player picks up an entity registered to this item object. The entity picked up is `entity`. If you overwrite this, remember to give the player the item with [ItemCarry/player/GiveCarryItem](#give-carry-item) and remove the entity.
 
@@ -368,4 +368,101 @@ shield1:Reset()
 shield2:Reset()
 shield3:Reset()
 
+```
+***
+
+# Soul Catchers
+
+_See [Soul Catcher entity file](https://github.com/Zet0rz/nzombies/blob/master-workshop/gamemodes/nzombies/entities/entities/nz_script_soulcatcher/shared.lua)._
+
+***
+
+#### Creation
+```Lua
+catcher = ents.Create("nz_script_soulcatcher")
+```
+Soul Catchers are just entities that will collect souls of nearby killed zombies. They are recommended to get `SetNoDraw(true)`, but can also have a model.
+
+***
+
+#### Set Catch Function
+```Lua
+catcher:SetCatchFunction( function(self) )
+```
+Sets the function that runs every time a soul is collected.
+
+***
+#### Set Complete Function
+```Lua
+catcher:SetCompleteFunction( function(self) )
+```
+Sets the function that runs when all souls have been collected
+
+***
+#### Set Target Amount
+```Lua
+catcher:SetTargetAmount( number )
+```
+Sets how many souls the catcher will need before it is completed.
+
+***
+#### Set Range
+```Lua
+catcher:SetRange( number )
+```
+Sets the range in which souls are collected.
+
+***
+#### Set Enabled
+```Lua
+catcher:SetEnabled( true/false )
+```
+Enables/Disables the catcher. It will not run while SetEnabled is set to false.
+
+***
+#### Set Release Override
+```Lua
+catcher:SetReleaseOverride( function(self, zombie) )
+```
+Overrides the function that handles effect and actual collecting of souls. This can be used to make custom effects. Remember to call `self:CollectSoul()` to make the catcher finish. It is recommended you do this at the end of the effect. You also need to use `self:SetCurrentAmount(number)` to increment its count.
+
+***
+#### Set Current Amount
+```Lua
+catcher:SetCurrentAmount( number )
+```
+Sets how many souls we currently have. This will not trigger CompleteFunction, call `catcher:CollectSoul()` after to do this. Current amount is stored in `catcher.CurrentAmount`.
+
+***
+#### Reset
+```Lua
+catcher:Reset()
+```
+Sets current amount of souls to 0.
+
+***
+
+## Snippets
+
+***
+
+Creates a Soul Collector that needs 20 kills within 400 units range while Electricity is on. When completed, it will open all doors that got the "hiddendoor" link set in the Door Tool.
+
+```Lua
+local collector = ents.Create("nz_script_soulcatcher")
+end
+collector:SetNoDraw(true)
+collector:SetPos(Vector(0,0,0)) -- Change this
+collector:SetModel("models/hunter/blocks/cube025x025x025.mdl")
+collector:Spawn()
+collector:SetTargetAmount(20)
+collector:SetRange(300)
+
+collector:SetCompleteFunction( function(self)
+	nzDoors:OpenLinkedDoors("hiddendoor")
+	self:Remove()
+end)
+gen:SetCondition( function(self, z, dmg)
+	return nzElec.Active
+end)
 ```
