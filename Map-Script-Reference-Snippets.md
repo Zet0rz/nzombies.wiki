@@ -219,3 +219,21 @@ gascanobject:Update()
 ```
 
 ***
+
+# Buildables
+
+_See [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)._
+
+***
+
+#### Creation
+```Lua
+workbench = ents.Create("buildable_table")
+```
+Buildable Tables are accessed by creating entities of the class _buildable_table_.
+
+#### Add Valid Craft
+```Lua
+workbench:AddValidCraft("id", table)
+```
+Adds a craftable item to this workbench's list of things that can be crafted at it. Takes a table containing crafting data, see (Creating a Buildable)[https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#creating-a-buildable].
