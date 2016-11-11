@@ -21,6 +21,8 @@ _For guides on how these utilities work, see [Advanced Map Scripting](https://gi
 
 # Item Carry System
 
+_See [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)._
+
 ***
 
 ## Items
