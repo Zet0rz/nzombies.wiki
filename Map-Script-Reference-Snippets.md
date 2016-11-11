@@ -11,10 +11,10 @@ _For guides on how these utilities work, see [Advanced Map Scripting](https://gi
  - [Player](#player)
  - [Snippets](#items)
 - [Buildables](#buildables)
+ - [Snippets](#snippets-1)
+- [nzEE.Major](#item-carry-system)
  - [Snippets]()
-- [nzEE.Major](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
- - [Snippets]()
-- [nzEE.Cam](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
+- [nzEE.Cam](#item-carry-system)
  - [Snippets]()
 
 ***
