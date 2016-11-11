@@ -6,10 +6,10 @@ _For guides on how these utilities work, see [Advanced Map Scripting](https://gi
 
 # Table of Contents
 
-- [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
- - [Items]()
- - [Player]()
- - [Snippets]()
+- [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#item-carry-system)
+ - [Items](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#items)
+ - [Player](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#player)
+ - [Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#items)
 - [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)
  - [Snippets]()
 - [nzEE.Major](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
