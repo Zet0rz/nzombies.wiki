@@ -66,7 +66,7 @@ _Either Model or Icon has to be set for the item to be visible on the HUD!_
 ```Lua
 item:SetIcon("materials/path/icon.png")
 ```
-__Optional.__ Sets the model to display on the HUD when an item of this ID is being carried.
+__Optional.__ Sets the icon to display on the HUD when an item of this ID is being carried. If Model is set, this icon will be displayed on top of the model's icon as a little icon in its corner. Otherwise, this icon will become the full-size icon for this item.
 
 _Either Model or Icon has to be set for the item to be visible on the HUD!_
 
