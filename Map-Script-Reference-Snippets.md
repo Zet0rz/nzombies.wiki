@@ -232,8 +232,138 @@ workbench = ents.Create("buildable_table")
 ```
 Buildable Tables are accessed by creating entities of the class _buildable_table_.
 
+***
+
 #### Add Valid Craft
 ```Lua
 workbench:AddValidCraft("id", table)
 ```
-Adds a craftable item to this workbench's list of things that can be crafted at it. Takes a table containing crafting data, see (Creating a Buildable)[https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#creating-a-buildable].
+Adds a craftable item to this workbench's list of things that can be crafted at it. Takes a table containing crafting data, see [Creating a Buildable](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#creating-a-buildable).
+
+***
+
+## Snippets
+
+***
+
+Adds the buildable __Zombie Shield__ to your config, along with a table to craft it at and all parts. You can edit the positions and angles in `shieldparts`, and add as many entries into each part's subtable as you want.
+
+```Lua
+local shieldparts = {
+	[1] = { -- Fence
+		{pos = Vector(324, 348, 205), ang = Angle(15,-45,0)},
+		{pos = Vector(16, 523, 180), ang = Angle(-8, 0, 0)},
+		{pos = Vector(602, 741, 332), ang = Angle(5, 0, 0)},
+		{pos = Vector(-205, 377, 132), ang = Angle(-90, -90, 180)},
+		{pos = Vector(575, 887, 186), ang = Angle(45, 90, 90)},
+	},
+	[2] = { -- Radiator
+		{pos = Vector(1200, -669, 274), ang = Angle(0,43,0)},
+		{pos = Vector(935, -349, 379), ang = Angle(-90, -133, 180)},
+		{pos = Vector(1116, -250, 274), ang = Angle(0,0,0)},
+		{pos = Vector(1130, -1058, 269), ang = Angle(45,-90,0)},
+		{pos = Vector(803, -1775, 338), ang = Angle(0,0,0)},
+	},
+	[3] = { -- Posts
+		{pos = Vector(336, 570, 16), ang = Angle(0,0,0)},
+		{pos = Vector(338, 120, 37), ang = Angle(-10, 18, 45)},
+		{pos = Vector(560, 960, 134), ang = Angle(-90, -90, 180)},
+		{pos = Vector(1059, 906, 0), ang = Angle(0,75,0)},
+		{pos = Vector(1615, 953, -4), ang = Angle(0,90,0)},
+	}
+}
+
+local shield1 = nzItemCarry:CreateCategory("shield1")
+shield1:SetIcon("spawnicons/models/props_c17/fence01b.png")
+shield1:SetText("Press E to pick up part.")
+shield1:SetDropOnDowned(false)
+shield1:SetShared(false)
+
+shield1:SetResetFunction( function(self)
+	local poss = shieldparts[1]
+	local ran = poss[math.random(table.Count(poss))]
+	if ran and ran.pos and ran.ang then
+		local part = ents.Create("nz_script_prop")
+		part:SetModel("models/props_c17/fence01b.mdl")
+		part:SetPos(ran.pos)
+		part:SetAngles(ran.ang)
+		part:Spawn()
+		self:RegisterEntity( part )
+	end
+end)
+shield1:Update()
+
+local shield2 = nzItemCarry:CreateCategory("shield2")
+shield2:SetIcon("spawnicons/models/props_c17/furnitureradiator001a.png")
+shield2:SetText("Press E to pick up part.")
+shield2:SetDropOnDowned(false)
+shield2:SetShared(false)
+
+shield2:SetResetFunction( function(self)
+	local poss = shieldparts[2]
+	local ran = poss[math.random(table.Count(poss))]
+	if ran and ran.pos and ran.ang then
+		local part = ents.Create("nz_script_prop")
+		part:SetModel("models/props_c17/furnitureradiator001a.mdl")
+		part:SetPos(ran.pos)
+		part:SetAngles(ran.ang)
+		part:Spawn()
+		self:RegisterEntity( part )
+	end
+end)
+shield2:Update()
+
+local shield3 = nzItemCarry:CreateCategory("shield3")
+shield3:SetIcon("spawnicons/models/props_c17/playgroundtick-tack-toe_post01.png")
+shield3:SetText("Press E to pick up part.")
+shield3:SetDropOnDowned(false)
+shield3:SetShared(false)
+
+shield3:SetResetFunction( function(self)
+	local poss = shieldparts[3]
+	local ran = poss[math.random(table.Count(poss))]
+	if ran and ran.pos and ran.ang then
+		local part = ents.Create("nz_script_prop")
+		part:SetModel("models/props_c17/playgroundtick-tack-toe_post01.mdl")
+		part:SetPos(ran.pos)
+		part:SetAngles(ran.ang)
+		part:Spawn()
+		self:RegisterEntity( part )
+	end
+end)
+shield3:Update()
+
+local buildabletbl = {
+	model = "models/weapons/w_zombieshield.mdl",
+	pos = Vector(0,0,60), -- (Relative to tables own pos)
+	ang = Angle(0,180,90), -- (Relative too)
+	parts = {
+		["shield1"] = {0,1}, -- Submaterials to "unhide" when this part is added
+		["shield2"] = {2}, -- id's are ItemCarry object IDs
+		["shield3"] = {3},
+		-- You can have as many as you want
+	},
+	usefunc = function(self, ply) -- When it's completed and a player presses E (optional)
+		if !ply:HasWeapon("nz_zombieshield") then
+			ply:Give("nz_zombieshield")
+		end
+	end,
+	text = "Press E to pick up Zombie Shield"
+}
+
+-- Put this inside mapscript.OnGameBegin()
+
+local tbl = ents.Create("buildable_table")
+tbl:AddValidCraft("Zombie Shield", buildabletbl)
+tbl:SetPos(Vector(-771, -880, -2)) -- Change this position
+tbl:SetAngles(Angle(0,-90,0)) -- Change this too
+tbl:Spawn()
+
+-- You can create multiple tables and give them all the same "buildabletbl" to allow
+-- the shield to be crafted multiple places (but only one at a time)
+
+shield1:Reset()
+shield2:Reset()
+shield3:Reset()
+
+```
