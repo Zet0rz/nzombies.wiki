@@ -462,7 +462,8 @@ collector:SetCompleteFunction( function(self)
 	nzDoors:OpenLinkedDoors("hiddendoor")
 	self:Remove()
 end)
-gen:SetCondition( function(self, z, dmg)
+collector:SetCondition( function(self, z, dmg)
 	return nzElec.Active
 end)
 ```
+***
