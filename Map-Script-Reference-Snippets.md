@@ -12,6 +12,8 @@ _For guides on how these utilities work, see [Advanced Map Scripting](https://gi
  - [Snippets](#items)
 - [Buildables](#buildables)
  - [Snippets](#snippets-1)
+- [Soul Collectors](#soul-collectors)
+ - [Snippets](#snippets-2)
 - [nzEE.Major](#item-carry-system)
  - [Snippets]()
 - [nzEE.Cam](#item-carry-system)
