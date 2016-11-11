@@ -276,7 +276,7 @@ local shieldparts = {
 }
 
 local shield1 = nzItemCarry:CreateCategory("shield1")
-shield1:SetIcon("spawnicons/models/props_c17/fence01b.png")
+shield1:SetModel("models/props_c17/fence01b.mdl")
 shield1:SetText("Press E to pick up part.")
 shield1:SetDropOnDowned(false)
 shield1:SetShared(false)
@@ -296,7 +296,7 @@ end)
 shield1:Update()
 
 local shield2 = nzItemCarry:CreateCategory("shield2")
-shield2:SetIcon("spawnicons/models/props_c17/furnitureradiator001a.png")
+shield2:SetModel("models/props_c17/furnitureradiator001a.mdl")
 shield2:SetText("Press E to pick up part.")
 shield2:SetDropOnDowned(false)
 shield2:SetShared(false)
@@ -316,7 +316,7 @@ end)
 shield2:Update()
 
 local shield3 = nzItemCarry:CreateCategory("shield3")
-shield3:SetIcon("spawnicons/models/props_c17/playgroundtick-tack-toe_post01.png")
+shield3:SetModel("models/props_c17/playgroundtick-tack-toe_post01.mdl")
 shield3:SetText("Press E to pick up part.")
 shield3:SetDropOnDowned(false)
 shield3:SetShared(false)
