@@ -9,7 +9,7 @@ This page contains a list of things you can apply to your weapons that will modi
 - [Pack-a-Punch Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-function)
 - [Re-Pack-a-Punch Function & Text](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#re-pack-a-punch-function)
 - [Pack-a-Punch Name](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-name)
-- [Pack-a-Punch Replacement](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-replacement) _(Planned)_
+- [Pack-a-Punch Replacement](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-replacement)
 - [Max Ammo Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#max-ammo-function)
 - [More Weapon Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#more-weapon-attributes)
 
@@ -61,7 +61,6 @@ The above way is the better way to do it, but it is also possible to apply to we
 `class` can also be a Display Name, and will then apply to all weapons that have this display name _(Not capital sensitive)_.
 
 ### Pack-a-Punch Replacement
-_This is a planned feature and will not work yet._
 
 Setting this will allow you to set which weapon this one will be replaced with when Pack-a-Punched. When Pack-a-Punch is applied to the weapon, rather than modifying its magazine and attachments, it will completely replace it with another weapon set by this class. It will also blacklist the weapon set, making it unable to be gotten from the Random Box by default _(Will not remove from Random Box list if already added)_. If the weapon is invalid, it will do default behaviour.  It is set like so:
 
