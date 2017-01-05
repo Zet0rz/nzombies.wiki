@@ -17,5 +17,5 @@
 **Q:** It says that there are no spawns set! What's happening?
 
 **A:** The most probable cause is that there is no config loaded. See **How do I load a config?** on how to load a config.
-
-Want to suggest a question? Comment on [Octothorpe Obelus' profile](https://steamcommunity.com/profiles/ScriptnLua) with you question and I will add it here.
+***
+Want to suggest a question? Comment on [Octothorpe Obelus' profile](https://steamcommunity.com/profiles/ScriptnLua) with your question and I will add it here.
