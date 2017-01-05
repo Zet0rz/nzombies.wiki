@@ -1,3 +1,5 @@
+### [FAQ](https://github.com/Zet0rz/nzombies/wiki/FAQ)
+
 ### Map Creation Process
 
 [Choosing a Good Map](https://github.com/Zet0rz/nzombies/wiki/Choosing-a-good-map)
