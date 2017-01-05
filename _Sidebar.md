@@ -1,4 +1,4 @@
-## [FAQ](https://github.com/Zet0rz/nzombies/wiki/FAQ)
+## [Frequently Asked Questions](https://github.com/Zet0rz/nzombies/wiki/Frequently-Asked-Questions)
 
 ### Map Creation Process
 
