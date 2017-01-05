@@ -1,6 +1,6 @@
 **Q:** Why can't I enter creative mode?
 
-***
+
 **A:** In order to enter creative mode you must be in a waiting stance. This means a game cannotcurrently be happening and in the bottom center should say waiting.
 
 **Q:** How do I load a config?
