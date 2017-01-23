@@ -5,7 +5,7 @@ In general, there's a few key factors that determine how good a map is for a gam
 - Tight corners, close quarters
 - Medium or larger size, multiple rooms
 - Good atmosphere
-- Dead ends/optimal spawnpoints
+- Dead ends/optimal spawn-points
 
 ## Zombie Incapabilities
 
@@ -17,11 +17,11 @@ Nextbots cannot swim in Garry's Mod yet, and will rather just walk across the bo
 
 __- Maps with ladders__
 
-Nextbots cannot climb ladders as of now. As a result, players can use them to get away from Zombies, or to places they can't even get to even by walking the long way around. They can also just stay on the middle of the ladder if it is tall enough and not be able to be hit. To prevent this, block off ladders with invisible walls and props. If the map is completely separated by ladders _(such as ttt_magma)_, you may be out of hope. Zombies will however despawn if they can't get to players, so if you got spawnpoints on both sides of the ladders, you _may_ be able to get them to spawn there.
+Nextbots cannot climb ladders as of now. As a result, players can use them to get away from Zombies, or to places they can't even get to even by walking the long way around. They can also just stay on the middle of the ladder if it is tall enough and not be able to be hit. To prevent this, block off ladders with invisible walls and props. If the map is completely separated by ladders _(such as ttt_magma)_, you may be out of hope. Zombies will however despawn if they can't get to players, so if you got spawn-points on both sides of the ladders, you _may_ be able to get them to spawn there.
 
 __- Maps with completely separated areas (only connected by things Zombies can't use, like elevators)__
 
-This goes under the same as ladders. You will have to avoid these areas or place spawnpoints on both sides. In some rare cases _(such as the elevator in the Map Script of ttt_kosovos Breakout)_ there are intentionally no spawnpoints on the other end. Zombies will just stay up on the main floor until the players come back. Just remember to force players back so they can't stay there forever.
+This goes under the same as ladders. You will have to avoid these areas or place spawn-points on both sides. In some rare cases _(such as the elevator in the Map Script of ttt_kosovos Breakout)_ there are intentionally no spawn-points on the other end. Zombies will just stay up on the main floor until the players come back. Just remember to force players back so they can't stay there forever.
 
 ## Tight corners, close quarters
 
@@ -62,19 +62,19 @@ With all that said though, you also have tools to help with the atmosphere. Firs
 
 _Making ttt_67thway_rework_b1 look like it's night time._
 
-## Dead Ends/Optimal Spawnpoints
+## Dead Ends/Optimal Spawn-points
 
-For maps to work well you will need actual places zombies can spawn. Optimally, you'd want barricades blocking the area and not just some spawnpoint inside the playing area. However Garry's Mod doesn't have many maps or gamemodes that use random rooms or areas like these, which can somewhat limit the selection of maps.
+For maps to work well you will need actual places zombies can spawn. Optimally, you'd want barricades blocking the area and not just some spawn-point inside the playing area. However Garry's Mod doesn't have many maps or gamemodes that use random rooms or areas like these, which can somewhat limit the selection of maps.
 
 ![](http://i.imgur.com/cQWPK15.png)
 
-_zs_subway, a map that has many small rooms suitable for zombie spawnpoints. Two rooms are highlighted in red in the picture above._
+_zs_subway, a map that has many small rooms suitable for zombie spawn-points. Two rooms are highlighted in red in the picture above._
 
-It doesn't necessarily have to be rooms, but areas that make for good spawnpoints. These make the map more interesting than one in which all zombies just spawn inside the playing area, and there are next to no barricades. Because of this, many maps won't work so well, especially maps such as those from Counter-Strike that are designed to not have many camping corners.
+It doesn't necessarily have to be rooms, but areas that make for good spawn-points. These make the map more interesting than one in which all zombies just spawn inside the playing area, and there are next to no barricades. Because of this, many maps won't work so well, especially maps such as those from Counter-Strike that are designed to not have many camping corners.
 
 ![](http://i.imgur.com/u3Ch9UN.jpg)
 
-_Maps such as those from CSS will not work well, simply because there are no good spawnpoint areas, or they are too far apart._
+_Maps such as those from CSS will not work well, simply because there are no good spawn-point areas, or they are too far apart._
 
 # Getting Started
 
