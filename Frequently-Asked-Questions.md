@@ -1,3 +1,5 @@
+### For Frequently Asked Questions regarding installation, bugs, and errors, see the [FAQ Thread on the Workshop Page](http://steamcommunity.com/workshop/filedetails/discussion/675138912/357288572118639985/).
+
 **Q:** Why can't I enter creative mode?
 
 **A:** In order to enter creative mode you must be in a waiting stance. This means a game cannot currently be happening and in the bottom center should say waiting.
@@ -12,7 +14,7 @@
 ***
 **Q:** It says that there is no Navmesh! How do I fix this?
 
-**A:** To generate a navmesh, open the console while in creative mode and type **nav_mark_walkable** then **nav_generate**.
+**A:** To generate a navmesh, go to Creative Mode and look at a walkable place, then open the console and type **nav_mark_walkable** then **nav_generate**.
 ***
 **Q:** It says that there are no spawns set! What's happening?
 
