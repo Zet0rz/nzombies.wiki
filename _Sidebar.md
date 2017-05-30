@@ -77,7 +77,3 @@
 [Available Hooks](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks)
 
 [Map Script Reference & Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
-
-### Gameplay
-
-[Setting Up Keybinds](https://github.com/Zet0rz/nzombies/wiki/Setting-Up-Key-Binds)
