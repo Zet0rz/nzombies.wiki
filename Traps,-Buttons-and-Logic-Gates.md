@@ -15,7 +15,7 @@ You can edit activatable entities by using the contexttmenu (C-Menu) and rightcl
 |ElectricityNeeded    |Bool  |Wether electricity is required or not for activation (default: True)                       |
 |RemoteActivated      |Bool  |If set to true this object can only be activated by another object/button and not by using it directly (default: false)|
 |Duration             |Float |How long the object should remain active, if set to a negative number it will remain enabled forever (Default: 60)|
-|[Planned] OneRound|Bool  |If set to true the object will remain active until the current round ends (default:???)    |
+|[Planned]OneRound|Bool  |If set to true the object will remain active until the current round ends (default:???)    |
 |Cooldown             |Float |How long the object should be disabled after deactivation, if set to a negative number it will remain disabled forever (Default: 30)|
 |Cost                 |Int   |How much points the activation will cost (Default: 0)                                      |
 
