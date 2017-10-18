@@ -35,5 +35,5 @@ For the best balance and gameplay experience, wall buys and doors should not hav
 - __750:__ First/Early doors, stronger pistols, stronger snipers
 - __1000:__ Mid-game doors, SMGs
 - __1250:__ Late-game doors, weak automatic rifles, strong SMGs
-- __1500:__ Special/Very big roosm, medium automatic rifles
+- __1500:__ Special/Very big rooms, medium automatic rifles, pump action shotguns
 - __2000:__ Very strong guns
