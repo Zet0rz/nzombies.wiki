@@ -17,6 +17,7 @@ __The folder needs the following in the end:__
 - Your config in `youraddon/lua/nz`
 - If you have an edited navmesh file, that file in `youraddon/maps`
 - An `addon.json` or `addon.txt` in the root folder of your addon `/youraddon`
+- If you have a mapscript, lua file in `lua/nzmapscripts/map_name;ConfigName.lua`
 
 ### 2) Converting your Config file
 
