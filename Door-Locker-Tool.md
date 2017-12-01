@@ -15,7 +15,7 @@ When enabled, the door will open all other doors with the same __Flag__ as this 
 
 - __Flag__
 
-The identifier that links this doors with others. When set, any door with the same Flag as this one will open together with this one. All Spawnpoints with this flag will also enable. This should be a number.
+The identifier that links this doors with others. When set, any door with the same Flag as this one will open together with this one. All Spawnpoints with this flag will also enable.
 
 - __Price__
 
