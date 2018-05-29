@@ -9,6 +9,7 @@ Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain ot
 | Enhanced Stealth Mod | hlPickupItem | Prevents HUD from showing.
 | Manual Weapon Pickup | N/A | Prevents starting weapons and creative tools.
 | Damage Numbers | N/A | Prevents getting points from zombies, and prevents damage scaling.
+| Life Mod | N/A | Prevents getting points from zombies.
 
 
 ### Finding conflicts
