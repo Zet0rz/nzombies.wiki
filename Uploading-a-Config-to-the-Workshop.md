@@ -57,6 +57,7 @@ You need to put this at the end of your config file seperated by another semicol
 
 Now recompile and update your addon with the newly changed config file name. Finally, all you need after this is to paste in the block of text below to your config's Workshop Page description and edit it to fit your config. Here is the template:
 ```
+Config Data (used in the config loader):
 [quote]{Config Name} = {
   "Description": "[Description]",
   "Map ID": "[Map ID]",
