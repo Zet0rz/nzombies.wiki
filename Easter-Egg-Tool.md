@@ -4,7 +4,7 @@ The Easter Egg Placer tool allows you to place small dolls that, when all have b
 
 ![The tool's interface](http://i.imgur.com/Xj1tESe.png)
 
-_And Easter Egg placed on a table._
+_An Easter Egg placed on a table._
 
 ### Tool and Controls
 
