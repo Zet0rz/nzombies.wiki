@@ -34,5 +34,6 @@ _If you wish to add your own map to the list, please use this template line:_
 * [Reconstruction (ttt_stone_v2)](http://steamcommunity.com/sharedfiles/filedetails/?id=741124513)
 * [Fake Town (ttt_nuketown)](http://steamcommunity.com/sharedfiles/filedetails/?id=746795057)
 * [Citadel (gm_citadel_v1)](http://steamcommunity.com/sharedfiles/filedetails/?id=748801618)
+* [Nzombies Militia Config (cs_militia)](https://steamcommunity.com/sharedfiles/filedetails/?id=1800694755)
 
 -WIP- (Maps/Configs will be added over time)
