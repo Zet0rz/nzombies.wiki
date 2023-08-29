@@ -10,7 +10,10 @@ Playable Piano | InstrumentChairModelHook | Prevents buying doors and certain ot
 | Manual Weapon Pickup | N/A | Prevents starting weapons and creative tools.
 | Damage Numbers | N/A | Prevents getting points from zombies, and prevents damage scaling.
 | Life Mod | N/A | Prevents getting points from zombies.
-
+| Hide Player names | IDK | Prevents showing text for buying.
+| Hide Voice Panels | IDK | Prevents showing text for buying.
+| Hide names and death notice | IDK | Prevents showing text for buying.
+| Hide Death Notice | IDK | Prevents showing text for buying.
 
 ### Finding conflicts
 
